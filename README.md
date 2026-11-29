@@ -96,6 +96,9 @@ and the longitude implied by the UTC offset.
 - The steps come **live from the watch's hardware step counter** while the app is open.
   In the background the app samples the counter about once an hour for the hourly bars.
 
+On the day it is installed, the app counts from the moment it was installed; from the next
+day it matches the daily step count.
+
 The app cannot read Samsung Health's step goal (Samsung does not share it with other apps),
 so it keeps its own goal. Set it to the same value as in Samsung Health.
 
