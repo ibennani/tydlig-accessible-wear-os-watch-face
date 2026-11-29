@@ -34,6 +34,19 @@ data class StepsState(
 ) {
 }
 
+/** Largest steps value accepted from the steps hint in tydlig://steps?steps=N. */
+const val MAX_STEPS_HINT = 1_000_000L
+
+/** Parses the optional steps hint. Returns null when it is missing, not a number, negative or implausibly large. */
+fun parseStepsHint(raw: String?): Long? {
+    val value = raw?.trim()?.toLongOrNull() ?: return null
+    return if (value in 0..MAX_STEPS_HINT) value else null
+}
+
+/** Steps to add to today's total so that it reaches the hint. 0 when there is no hint or the total is already at least the hint. */
+fun hintAdjustment(total: Long, hint: Long?): Long =
+    if (hint != null && hint > total) hint - total else 0L
+
 /** Steps per hour: steps(h) = total at end of h minus total at end of h-1 (0 at midnight). Missing hours are carried forward. */
 fun hourlySteps(hours: LongArray): LongArray {
     val result = LongArray(24)
@@ -86,7 +99,7 @@ class StepsRepository(private val context: Context) {
      * a reboot (counter lower than the last seen value: steps counted before the reboot go to carry).
      * Returns today's steps.
      */
-    suspend fun recordCounter(counter: Long, now: ZonedDateTime = ZonedDateTime.now(zone)): Long {
+    suspend fun recordCounter(counter: Long, now: ZonedDateTime = ZonedDateTime.now(zone), hint: Long? = null): Long {
         var total = 0L
         context.stepsStore.edit { p ->
             val today = now.toLocalDate().toString()
@@ -115,6 +128,13 @@ class StepsRepository(private val context: Context) {
                 baseline = 0L
             }
             total = carry + (counter - baseline)
+            // Steps hint from the watch face: move today's baseline so that today's total matches it.
+            // Only today's baseline changes; the hour of this sample gets the difference.
+            val extra = hintAdjustment(total, hint)
+            if (extra > 0) {
+                baseline -= extra
+                total += extra
+            }
             p[Keys.BASELINE] = baseline
             p[Keys.CARRY] = carry
             p[Keys.LAST_COUNTER] = counter

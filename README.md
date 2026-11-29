@@ -91,6 +91,8 @@ and the longitude implied by the UTC offset.
   current hour is highlighted.
 - Tap "of 10 000" to change the goal in steps of 500, or set it with the deep link
   `tydlig://steps?goal=10000`.
+- Optional `steps=N` in the same link sets today's count to N (only upward; the baseline for
+  today moves, earlier hours are unchanged). Invalid or negative values are ignored.
 - The steps come **live from the watch's hardware step counter** while the app is open.
   In the background the app samples the counter about once an hour for the hourly bars.
 

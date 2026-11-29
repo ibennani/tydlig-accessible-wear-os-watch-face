@@ -156,6 +156,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         HourlyAlarm.schedule(this)
         handleGoalFromIntent(intent)
+        handleStepsHintFromIntent(intent)
         permissionGranted.value = hasPermission()
         if (permissionGranted.value) registerPassiveListener()
 
@@ -179,6 +180,7 @@ class MainActivity : ComponentActivity() {
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         handleGoalFromIntent(intent)
+        handleStepsHintFromIntent(intent)
     }
 
     private fun hasPermission(): Boolean =
@@ -213,6 +215,12 @@ class MainActivity : ComponentActivity() {
                 Thread.currentThread().interrupt()
             }
         }, ContextCompat.getMainExecutor(this))
+    }
+
+    /** Today's steps from the steps hint in tydlig://steps?steps=N (invalid values are ignored). */
+    private fun handleStepsHintFromIntent(intent: Intent?) {
+        val hint = parseStepsHint(intent?.data?.getQueryParameter("steps")) ?: return
+        lifecycleScope.launch(Dispatchers.IO) { StepSensors.sampleAndRecord(this@MainActivity, "hint", hint) }
     }
 
     /** Goal from the intent extra "goal" (Int) or from the deep link tydlig://steps?goal=NNNN. */

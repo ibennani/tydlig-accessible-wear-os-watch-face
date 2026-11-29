@@ -56,13 +56,13 @@ object StepSensors {
     }
 
     /** Reads the counter and saves it to the data store. Returns today's steps, or null. */
-    suspend fun sampleAndRecord(ctx: Context, source: String): Long? {
+    suspend fun sampleAndRecord(ctx: Context, source: String, hint: Long? = null): Long? {
         val counter = readCounterOnce(ctx)
         if (counter == null) {
             Log.w(TAG, "sampling ($source): no sensor event before the timeout")
             return null
         }
-        val total = StepsRepository(ctx).recordCounter(counter, ZonedDateTime.now())
+        val total = StepsRepository(ctx).recordCounter(counter, ZonedDateTime.now(), hint)
         return total
     }
 }
