@@ -79,6 +79,13 @@ Islands, Casablanca, New York, Bangkok, Tokyo, Sydney …). When you travel and 
 changes time zone, the colors follow the sun there. Unknown time zones use 50° latitude
 and the longitude implied by the UTC offset.
 
+The background colour is calculated once a minute (it only changes with the minute), so
+the sun calculation is not repeated for every frame. The seconds ring and the sparkle still
+follow the seconds.
+
+**Always-on display** (version 1.0.2): only the time (HH:mm, 24 h) is shown, in grey on a
+black background, in the same place as the normal time. The rest is hidden.
+
 ## The Steps app
 
 ![The Steps app: a ring toward the daily goal, steps hour by hour, and a blue ring when the goal is reached](docs/images/steps-app.png)
@@ -250,7 +257,8 @@ licenses/                   font license
   ("counting from HH:MM"); the hourly bars can be a few minutes late because Android delays
   background alarms to save battery.
 - **Weather "windy"** has no icon of its own.
-- **Always-on display** is not designed (the face is meant for use with always-on off).
+- **Always-on display** shows only the time (see *Colors that follow the sun*). It is not
+  tested on the watch yet.
 - The release APKs are **signed with the author's key**.
 
 ## Credits and licenses
