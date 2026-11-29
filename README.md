@@ -233,10 +233,10 @@ licenses/                   font license
   Wear OS 6, Swedish). The **spoken order** has not been verified yet: the accessibility
   tree lists them as time, date, seconds, battery, steps, weather, heart rate, which may
   be Samsung's own sorting. Numbers are read without a thousands separator ("5241").
-- **Tap areas**: the steps, heart rate and weather tap areas are smaller than the
-  recommended 48 × 48 dp (about 115 × 36, 60 × 29 and 75 × 26 dp on the test watch,
-  480 px, 340 dpi). Making them larger would make them overlap; the time and
-  seconds areas are at least 48 dp.
+- **Tap areas**: measured on the test watch (480 px, 340 dpi), all tap areas are a little
+  below the recommended 48 × 48 dp in at least one direction: time about 119 × 45,
+  seconds 45 × 45, steps 115 × 36, heart rate 60 × 29 and weather 75 × 26 dp. The layout
+  is dense, so larger areas would overlap each other.
 - **Text size**: a watch face cannot follow the watch's font size setting; Tydlig uses
   large text from the start instead. The Steps app follows the setting.
 - **Location** is estimated from the time zone (no GPS for watch faces), so places far
