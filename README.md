@@ -1,54 +1,241 @@
-# Tydlig: accessible Wear OS watch face and Steps app
+# Tydlig – an accessible Wear OS watch face
 
-Two projects for Wear OS (Galaxy Watch, Android 16 / API 36):
+**Tydlig** (Swedish for *clear*) is a digital watch face for Wear OS whose colors follow the
+sun through the day, with a small companion app that shows your steps hour by hour. It is
+built to be **easy to read** and **usable with the TalkBack screen reader**.
 
-- **watchface/**: the *Tydlig* watch face (Watch Face Format v4). It is resource-only and
-  includes screen reader (TalkBack) descriptions for the date, time, steps, battery, heart
-  rate, weather and touch zones. English by default, Swedish in `res/raw-sv/` and `res/values-sv/`.
-- **step-app/**: the *Steps* app (Kotlin, Jetpack Compose for Wear OS). It reads the watch's step
-  counter, shows today's steps, hour-by-hour steps and a daily goal. Reachable from the watch face
-  via the step zone. English by default, Swedish in `res/values-sv/`.
+![Tydlig at night, at golden hour and at midday](docs/images/hero.png)
 
-Package names: `io.github.ibennani.tydlig` (watch face) and `io.github.ibennani.tydlig.steps` (app).
+*Renders of the watch face at night, at golden hour and at midday (step goal reached: the
+step count turns white). English labels; on a Swedish watch the labels are in Swedish.*
 
-## Build
+Made with **[wear-os-watch-builder](https://github.com/ibennani/wear-os-watch-builder)**, a
+skill that lets Claude design, build and install watch faces and watch apps on a Wear OS
+watch over Wi-Fi, without Android Studio or Watch Face Studio.
 
-Requirements: Android SDK with build-tools 36.0.0 and platform android-36, JDK 17, and a
-signing keystore of your own.
+---
 
-```sh
-export ANDROID_SDK_ROOT=/path/to/Android/Sdk
-export TYDLIG_KEYSTORE=/path/to/your-keystore.jks
-export TYDLIG_KEY_ALIAS=your-key-alias
-export TYDLIG_KEYSTORE_PASSWORD='your-password'   # or read it from a file in your shell
+## Contents
 
-# Watch face
-cd watchface && ./build.sh          # writes build/tydlig-watchface.apk
+- [Features](#features)
+- [Colors that follow the sun](#colors-that-follow-the-sun)
+- [The Steps app](#the-steps-app)
+- [Accessibility](#accessibility)
+- [Install](#install)
+- [Build from source](#build-from-source)
+- [Repository layout](#repository-layout)
+- [Requirements and testing](#requirements-and-testing)
+- [Known limitations](#known-limitations)
+- [Credits and licenses](#credits-and-licenses)
 
-# Steps app
-cd step-app && ./gradlew :app:assembleRelease    # writes app/build/outputs/apk/release/app-release.apk
-```
+---
 
-The app build fails with a clear message if the `TYDLIG_*` variables are missing for a release build.
-Debug builds do not need a keystore.
+## Features
+
+| | |
+|---|---|
+| **Time** | Large bold 24-hour time; each digit sits in a fixed-width box, so the time does not jump sideways |
+| **Seconds** | A seconds ring runs around the edge in a recessed groove, with a small sparkling star at its tip; the ring fades out softly at the full minute |
+| **Date and week** | "Sun 29 Nov" and "Week 48" |
+| **Steps** | Today's steps; the number turns **white** when your daily goal (from Samsung Health / the watch) is reached |
+| **Battery** | Percentage plus a thin ring that fills with the charge; the color goes from blue via green, yellow and orange to red |
+| **Heart rate** | Beats per minute, colored by zone (under 60, 60–79, … 180 and over) |
+| **Weather** | Temperature and a multi-colored icon (sun, moon, partly cloudy, cloudy, rain, sleet, snow, thunder, fog) |
+| **3D look** | A raised outer rim, a groove for the seconds ring and a slightly sunken dial, lit from the upper left |
+| **Taps** | Hours/minutes open alarms, seconds open the timer, steps open the Steps app, heart rate starts a measurement, weather opens the weather app |
+| **Settings** | Show or hide the seconds, the seconds ring and the sparkle (in the watch face editor) |
+| **Languages** | English and Swedish, chosen automatically from the watch's language |
+
+The watch face is written directly in Google's
+[Watch Face Format](https://developer.android.com/training/wearables/wff) (version 4). It has
+no code: everything, including the sun calculation, is XML and expressions.
+
+## Colors that follow the sun
+
+![The watch face in eight phases of the day: night, nautical twilight, blue hour, dusk, sun on the horizon, golden hour, morning and the highest sun of the day](docs/images/day-cycle.png)
+
+The background, the seconds ring, the date, the seconds and the step count change color
+smoothly through the day. All colors have the same darkness (or lightness), so the
+contrast stays the same; only the hue changes.
+
+**How it works** – the watch face computes the **height of the sun** itself, every time it
+draws:
+
+1. **How far north the sun is today** (the declination, −23° in December to +23° in June),
+   from the date.
+2. **Where the sun is on its daily path** (the hour angle, 15° per hour), from the exact UTC
+   time and the longitude, with the small *equation of time* correction.
+3. **The sun's height**: `asin(sin φ · sin δ + cos φ · cos δ · cos H)`.
+4. **Today's highest and lowest sun**: `90° − |φ − δ|` and `|φ + δ| − 90°`.
+5. The color is chosen by where the sun is between today's lowest and highest point:
+   night → nautical twilight → blue hour → dusk → sun on the horizon → golden hour →
+   morning/afternoon → highest sun. Below the horizon the real angles are used
+   (−4°, −6°, −12°, −18°); they are compressed only when the sun does not get that low
+   (summer nights in the far north), so **every day passes through all colors**.
+
+**Where you are**: a watch face cannot read the GPS position. Tydlig uses the watch's
+**time zone** instead and a table of about 40 cities (Stockholm, London, Madrid, Canary
+Islands, Casablanca, New York, Bangkok, Tokyo, Sydney …). When you travel and the watch
+changes time zone, the colors follow the sun there. Unknown time zones use 50° latitude
+and the longitude implied by the UTC offset.
+
+## The Steps app
+
+![The Steps app: a ring toward the daily goal, steps hour by hour, and a blue ring when the goal is reached](docs/images/steps-app.png)
+
+*Renders of the Steps app.* Tap the step count on the watch face to open it.
+
+- A ring that fills toward your daily goal (green; **blue** when the goal is reached), the
+  step count and the goal.
+- Scroll down (finger or rotating bezel/crown) for **steps hour by hour** with bars; the
+  current hour is highlighted.
+- Tap "of 10 000" to change the goal in steps of 500, or set it with the deep link
+  `tydlig://steps?goal=10000`.
+- The steps come **live from the watch's hardware step counter** while the app is open.
+  In the background the app samples the counter about once an hour for the hourly bars.
+
+The app cannot read Samsung Health's step goal (Samsung does not share it with other apps),
+so it keeps its own goal. Set it to the same value as in Samsung Health.
+
+## Accessibility
+
+Tydlig is designed so that it **looks the same for everyone** and still works for people
+who use the **TalkBack** screen reader, cannot tell some colors apart, or have low vision.
+
+What is built in:
+
+- **Screen reader texts** for everything that carries information, read as whole
+  sentences, for example *"Sunday 29 November, week 48"*, *"14:32"* (one unit, not digit
+  by digit), *"6 482 steps of 10 000"* or *"…, goal reached"*, *"battery 15 percent, low"*,
+  *"heart rate 71 beats per minute"*, *"minus 2 degrees, partly cloudy"*.
+- **Decoration is silent**: background, rim, tick marks, seconds ring, sparkle and battery
+  ring have no screen reader text.
+- **Reading order**: date → time → steps → battery → heart rate → weather.
+- **Every tap area says what it does**: "Steps, opens steps view", "Time, opens alarm" …
+- **Color is never the only signal**: the meaning of the white step count and the battery
+  and heart-rate colors is also said in words (and the numbers are always shown).
+- **Contrast**: every text meets at least **7:1** against the background in all 33 color
+  steps of the day (worst case 10.4:1 for the date); WCAG asks 4.5:1.
+- **Flashing**: the sparkle is small and changes only slightly in brightness; it can be
+  turned off in the watch face editor ("Sparkle (animated)").
+- **Steps app**: TalkBack reads the ring as progress ("6 482 of 10 000 steps, 65 percent"),
+  each hour as one item ("08 to 09, 1 430 steps"), the goal buttons as "Increase the goal
+  by 500" / "Decrease …", and the text follows the watch's font size (it shrinks to fit
+  inside the ring if needed).
+- **Languages**: English and Swedish texts, so TalkBack pronounces them correctly.
+
+How this was done is described in the skill's
+[accessibility guide](https://github.com/ibennani/wear-os-watch-builder/blob/main/wear-os-watch-builder/references/accessibility.md),
+including the automatic check that was run on this watch face.
+
+Status: see [Known limitations](#known-limitations). Feedback from TalkBack users is very
+welcome – please open an issue.
 
 ## Install
 
-```sh
-adb install -r tydlig-watchface-1.0.0.apk
-adb install -r app-release.apk
+You need a Wear OS 6 watch (for example a Samsung Galaxy Watch with Wear OS 6) with
+**Developer options** and **Wireless debugging** turned on, and `adb` on your computer.
+The skill's guide [Prepare your watch](https://github.com/ibennani/wear-os-watch-builder#prepare-your-watch-once)
+explains this step by step.
+
+1. Download `tydlig-watchface-*.apk` and `tydlig-steps-*.apk` from
+   [Releases](https://github.com/ibennani/tydlig-accessible-wear-os-watch-face/releases).
+2. Connect to the watch and install both:
+   ```bash
+   adb connect <watch-ip>:<connection-port>
+   adb install -r tydlig-watchface-1.0.0.apk
+   adb install -r tydlig-steps-1.0.0.apk
+   ```
+3. Choose Tydlig as your watch face. On Samsung watches, sideloaded watch faces may not
+   appear in the picker; activate it once with
+   ```bash
+   adb shell am broadcast -a com.google.android.wearable.app.DEBUG_SURFACE \
+     --es operation set-watchface --es watchFaceId io.github.ibennani.tydlig
+   ```
+   After that it is among your favourites.
+4. Open the Steps app once (tap the step count) and allow **physical activity**.
+
+Or let Claude do all of it with the
+[wear-os-watch-builder](https://github.com/ibennani/wear-os-watch-builder) skill.
+
+## Build from source
+
+Requirements: Android SDK with build-tools 36.0.0 and platform `android-36`, JDK 17, and
+your own signing key (a `.jks` keystore).
+
+```bash
+export ANDROID_SDK_ROOT=/path/to/Android/Sdk
+export TYDLIG_KEYSTORE=/path/to/your-keystore.jks
+export TYDLIG_KEY_ALIAS=your-key-alias
+export TYDLIG_KEYSTORE_PASSWORD='your-password'
+
+# Watch face (no code: validate, compile resources, link, sign)
+cd watchface && ./build.sh                       # -> build/tydlig-watchface.apk
+
+# Steps app (Kotlin, Jetpack Compose for Wear OS)
+cd step-app && ./gradlew :app:assembleRelease     # -> app/build/outputs/apk/release/
 ```
 
-Then set the watch face from the watch's watch face picker, or with
-`am broadcast -a com.google.android.wearable.app.DEBUG_SURFACE --es operation set-watchface --es watchFaceId io.github.ibennani.tydlig`.
+An app signed with your key cannot update an app signed with another key; uninstall first
+if you switch between the release APKs and your own builds.
 
-## Deep links
+The images in `watchface/res/drawable-nodpi/` (rim and shading, sparkle, weather icons)
+are generated by `tools/gen_res.py` (Python, Pillow, NumPy).
 
-- `tydlig://steps?goal=10000` sets the daily goal (also available as the Int intent extra `goal`).
+## Repository layout
 
-## Notes
+```
+watchface/                  the watch face (Watch Face Format v4, no code)
+├── AndroidManifest.xml
+├── build.sh                builds and signs the APK
+└── res/
+    ├── raw/watchface.xml   the whole watch face (English)
+    ├── raw-sv/watchface.xml  the same in Swedish
+    ├── values*/strings.xml   labels and screen reader texts (English, Swedish)
+    ├── drawable-nodpi/     rim and shading, sparkle, weather icons, preview
+    └── font/               Roboto Regular and Bold
+step-app/                   the Steps app (Kotlin, Compose for Wear OS, Health Services)
+tools/gen_res.py            generates the watch face images
+docs/images/                pictures for this README
+licenses/                   font license
+```
 
-- The step counter is the hardware sensor (`TYPE_STEP_COUNTER`). Steps before the first start of the day
-  cannot be recovered, so the app shows "counting from HH:MM".
-- Health Services passive updates are used only as a trigger to read the hardware counter.
-- Hourly samples use an inexact alarm (`setAndAllowWhileIdle`), so hour boundaries can be a few minutes late.
+## Requirements and testing
+
+- **Wear OS 6** (API 36) for the watch face (Watch Face Format version 4). The Steps app
+  runs on Wear OS 3 and later (API 30).
+- Developed and tested on a **Samsung Galaxy Watch (SM-L705F), Wear OS 6**.
+- Tested on that watch (Swedish version): the sun calculation and colors, the seconds ring,
+  the battery ring, the step goal from Samsung Health, and the Steps app reading the
+  hardware step counter.
+- Version 1.0.0 (English + Swedish, package names `io.github.ibennani.*`) is built and
+  validated against Google's schema, but has not yet been installed on a watch.
+
+## Known limitations
+
+- **TalkBack**: the screen reader texts follow Google's documentation and pass the schema
+  and the accessibility check, but have **not yet been verified with TalkBack on a watch**.
+  This will be updated after testing.
+- **Tap areas**: the steps, heart rate and weather tap areas are smaller than the
+  recommended 48 × 48 dp (about 123 × 38, 64 × 31 and 80 × 28 dp, estimated for a
+  480 px, 320 dpi screen). Making them larger would make them overlap; the time and
+  seconds areas are at least 48 dp.
+- **Text size**: a watch face cannot follow the watch's font size setting; Tydlig uses
+  large text from the start instead. The Steps app follows the setting.
+- **Location** is estimated from the time zone (no GPS for watch faces), so places far
+  apart in the same time zone get the same colors.
+- **Swedish month names** come from the watch (for example "nov." with a period).
+- **Steps app**: steps taken before the app was first opened on a day cannot be read
+  ("counting from HH:MM"); the hourly bars can be a few minutes late because Android delays
+  background alarms to save battery.
+- **Weather "windy"** has no icon of its own.
+- **Always-on display** is not designed (the face is meant for use with always-on off).
+- The release APKs are **signed with the author's key**.
+
+## Credits and licenses
+
+- Code, watch face and images: **MIT License** – see [LICENSE](LICENSE). © Ilias Bennani.
+- Roboto font: **SIL Open Font License 1.1** – see [licenses/ROBOTO-OFL.txt](licenses/ROBOTO-OFL.txt).
+- Built with [wear-os-watch-builder](https://github.com/ibennani/wear-os-watch-builder)
+  and [Claude](https://claude.ai).
+- Watch Face Format: Google, <https://developer.android.com/training/wearables/wff>.

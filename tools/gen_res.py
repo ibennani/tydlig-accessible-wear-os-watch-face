@@ -68,29 +68,29 @@ def moon(d,c,s,sc=1.0,ox=0,oy=0):
 def icon(kind,size=96):
     s=size*4; im=Image.new('RGBA',(s,s),(0,0,0,0)); d=ImageDraw.Draw(im); c=s/2
     CW=(236,242,250); CS=(170,186,210); CD=(150,160,180); CDS=(110,120,140)
-    if kind=='sol': sun(d,c,c,s*0.95)
-    elif kind=='mane':
+    if kind=='sun': sun(d,c,c,s*0.95)
+    elif kind=='moon':
         moon(d,c,s)
         for (x,y,rr) in [(0.78,0.22,0.03),(0.7,0.62,0.02)]: d.ellipse([x*s-rr*s,y*s-rr*s,x*s+rr*s,y*s+rr*s],fill=(255,240,190))
-    elif kind=='halvklart': sun(d,c-0.14*s,c-0.14*s,s*0.7); cloud(d,c+0.08*s,c+0.08*s,s*0.72,CW,CS)
-    elif kind=='halvklart_natt':
+    elif kind=='partly_cloudy': sun(d,c-0.14*s,c-0.14*s,s*0.7); cloud(d,c+0.08*s,c+0.08*s,s*0.72,CW,CS)
+    elif kind=='partly_cloudy_night':
         mm=Image.new('RGBA',(s,s),(0,0,0,0)); moon(ImageDraw.Draw(mm),c,s,0.8,-0.14,-0.16); im.alpha_composite(mm); d=ImageDraw.Draw(im); cloud(d,c+0.08*s,c+0.1*s,s*0.72,(205,214,230),(150,164,188))
-    elif kind=='molnigt': cloud(d,c+0.12*s,c-0.14*s,s*0.55,CD,CDS); cloud(d,c-0.04*s,c+0.04*s,s*0.8,CW,CS)
-    elif kind in('regn','sno','aska','snoblandat'):
-        cloud(d,c,c-0.14*s,s*0.82,(200,210,226) if kind!='aska' else (150,156,176),(150,164,188) if kind!='aska' else (110,116,136))
-        if kind in('regn','snoblandat'):
+    elif kind=='cloudy': cloud(d,c+0.12*s,c-0.14*s,s*0.55,CD,CDS); cloud(d,c-0.04*s,c+0.04*s,s*0.8,CW,CS)
+    elif kind in('rain','snow','thunder','sleet'):
+        cloud(d,c,c-0.14*s,s*0.82,(200,210,226) if kind!='thunder' else (150,156,176),(150,164,188) if kind!='thunder' else (110,116,136))
+        if kind in('rain','sleet'):
             for i,(x,y) in enumerate([(0.3,0.68),(0.5,0.75),(0.7,0.68)]):
-                if kind=='snoblandat' and i==1: continue
+                if kind=='sleet' and i==1: continue
                 d.ellipse([x*s-0.045*s,y*s-0.02*s,x*s+0.045*s,y*s+0.08*s],fill=BLUE); d.polygon([(x*s-0.04*s,y*s+0.02*s),(x*s+0.04*s,y*s+0.02*s),(x*s,y*s-0.07*s)],fill=BLUE)
-        if kind in('sno','snoblandat'):
-            pts=[(0.3,0.72),(0.5,0.8),(0.7,0.72)] if kind=='sno' else [(0.5,0.76)]
+        if kind in('snow','sleet'):
+            pts=[(0.3,0.72),(0.5,0.8),(0.7,0.72)] if kind=='snow' else [(0.5,0.76)]
             for (x,y) in pts:
                 for a in (0,60,120): rr=math.radians(a); d.line([x*s-math.cos(rr)*0.06*s,y*s-math.sin(rr)*0.06*s,x*s+math.cos(rr)*0.06*s,y*s+math.sin(rr)*0.06*s],fill=(255,255,255),width=int(0.025*s))
-        if kind=='aska': d.polygon([(0.52*s,0.52*s),(0.38*s,0.74*s),(0.5*s,0.74*s),(0.42*s,0.95*s),(0.66*s,0.66*s),(0.53*s,0.66*s),(0.62*s,0.52*s)],fill=(255,206,64))
-    elif kind=='dimma':
+        if kind=='thunder': d.polygon([(0.52*s,0.52*s),(0.38*s,0.74*s),(0.5*s,0.74*s),(0.42*s,0.95*s),(0.66*s,0.66*s),(0.53*s,0.66*s),(0.62*s,0.52*s)],fill=(255,206,64))
+    elif kind=='fog':
         cloud(d,c,c-0.18*s,s*0.7,(200,210,226),(160,172,194))
         for i,y in enumerate((0.62,0.74,0.86)): d.rounded_rectangle([(0.14+0.06*i)*s,y*s,(0.86-0.04*i)*s,(y+0.06)*s],radius=0.03*s,fill=(190,200,216))
     return im.resize((size,size),Image.LANCZOS)
-for k in ['sol','mane','halvklart','halvklart_natt','molnigt','regn','sno','snoblandat','aska','dimma']:
+for k in ['sun','moon','partly_cloudy','partly_cloudy_night','cloudy','rain','snow','sleet','thunder','fog']:
     save(icon(k),'w_'+k)
 print('klart')

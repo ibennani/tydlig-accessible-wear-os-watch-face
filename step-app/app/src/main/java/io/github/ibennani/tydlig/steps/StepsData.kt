@@ -17,7 +17,7 @@ import java.time.LocalTime
 import java.time.ZoneId
 import java.time.ZonedDateTime
 
-private val Context.stepsStore: DataStore<Preferences> by preferencesDataStore(name = "steg")
+private val Context.stepsStore: DataStore<Preferences> by preferencesDataStore(name = "steps")
 
 const val DEFAULT_GOAL = 6000
 const val GOAL_STEP = 500
