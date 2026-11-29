@@ -5,15 +5,11 @@
     <string name="cfg_ring" formatted="false">Show seconds ring</string>
     <string name="cfg_sparkle" formatted="false">Sparkle (animated)</string>
     <string name="sr_date" formatted="false">%s %s %s, week %s</string>
-    <string name="sr_time" formatted="false">%s:%s</string>
-    <string name="sr_steps" formatted="false">%s steps of %s%s</string>
     <string name="sr_battery" formatted="false">battery %s percent%s</string>
-    <string name="sr_heart_rate" formatted="false">heart rate %s beats per minute</string>
-    <string name="sr_weather" formatted="false">%s degrees, %s</string>
-    <string name="sr_weather_missing" formatted="false">weather unavailable</string>
-    <string name="sr_tap_time" formatted="false">Time, opens alarm</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, opens alarm</string>
     <string name="sr_tap_seconds" formatted="false">Seconds, opens timer</string>
-    <string name="sr_tap_steps" formatted="false">Steps, opens steps view</string>
-    <string name="sr_tap_heart_rate" formatted="false">Heart rate, measures heart rate</string>
-    <string name="sr_tap_weather" formatted="false">Weather, opens weather app</string>
+    <string name="sr_tap_steps" formatted="false">%s steps of %s%s, opens steps view</string>
+    <string name="sr_tap_heart_rate" formatted="false">heart rate %s beats per minute, tap to measure</string>
+    <string name="sr_tap_weather" formatted="false">%s degrees, %s, opens weather</string>
+    <string name="sr_tap_weather_missing" formatted="false">weather unavailable, opens weather</string>
 </resources>

@@ -5,15 +5,11 @@
     <string name="cfg_ring" formatted="false">Visa sekundring</string>
     <string name="cfg_sparkle" formatted="false">Gnista (animerad)</string>
     <string name="sr_date" formatted="false">%s %s %s, vecka %s</string>
-    <string name="sr_time" formatted="false">%s:%s</string>
-    <string name="sr_steps" formatted="false">%s steg av %s%s</string>
     <string name="sr_battery" formatted="false">batteri %s procent%s</string>
-    <string name="sr_heart_rate" formatted="false">puls %s slag per minut</string>
-    <string name="sr_weather" formatted="false">%s grader, %s</string>
-    <string name="sr_weather_missing" formatted="false">väder saknas</string>
-    <string name="sr_tap_time" formatted="false">Tid, öppnar alarm</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, öppnar alarm</string>
     <string name="sr_tap_seconds" formatted="false">Sekunder, öppnar timer</string>
-    <string name="sr_tap_steps" formatted="false">Steg, öppnar stegvyn</string>
-    <string name="sr_tap_heart_rate" formatted="false">Puls, mäter puls</string>
-    <string name="sr_tap_weather" formatted="false">Väder, öppnar väderappen</string>
+    <string name="sr_tap_steps" formatted="false">%s steg av %s%s, öppnar stegvyn</string>
+    <string name="sr_tap_heart_rate" formatted="false">puls %s slag per minut, tryck för att mäta</string>
+    <string name="sr_tap_weather" formatted="false">%s grader, %s, öppnar väder</string>
+    <string name="sr_tap_weather_missing" formatted="false">väder saknas, öppnar väder</string>
 </resources>
