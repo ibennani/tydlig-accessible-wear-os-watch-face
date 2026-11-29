@@ -1,0 +1,14 @@
+# Build output
+build/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+*.idsig
+local.properties
+
+# Signing material (never commit)
+*.jks
+*.keystore
+password.txt
+*.p12

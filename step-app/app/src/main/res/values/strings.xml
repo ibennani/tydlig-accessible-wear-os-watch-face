@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Steps</string>
+    <string name="perm_text" formatted="false">Steps needs access to activity data.</string>
+    <string name="perm_allow" formatted="false">Allow</string>
+    <string name="header_today" formatted="false">Steps today · %s</string>
+    <string name="no_steps" formatted="false">No steps yet</string>
+    <string name="ring_steps" formatted="false">Steps</string>
+    <string name="ring_of" formatted="false">of %s</string>
+    <string name="ring_baseline" formatted="false">counting from %s</string>
+    <string name="ring_baseline_desc" formatted="false">, counting from %s</string>
+    <string name="ring_hint" formatted="false">hour by hour</string>
+    <string name="ring_reached" formatted="false">, goal reached</string>
+    <string name="ring_desc" formatted="false">%1$s of %2$s steps, %3$s percent%4$s</string>
+    <string name="ring_change_goal" formatted="false">Change goal</string>
+    <string name="hour_row" formatted="false">%1$s to %2$s, %3$s steps</string>
+    <string name="hour_row_current" formatted="false">current hour, %1$s to %2$s, %3$s steps</string>
+    <string name="goal_title" formatted="false">Daily goal</string>
+    <string name="btn_done" formatted="false">Done</string>
+    <string name="goal_up" formatted="false">Increase goal by 500</string>
+    <string name="goal_down" formatted="false">Decrease goal by 500</string>
+    <string name="goal_value" formatted="false">Goal %s steps</string>
+</resources>

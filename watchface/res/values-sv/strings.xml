@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_sec" formatted="false">Visa sekunder</string>
+    <string name="cfg_ring" formatted="false">Visa sekundring</string>
+    <string name="cfg_spark" formatted="false">Gnista (animerad)</string>
+    <string name="sr_datum" formatted="false">%s %s %s, vecka %s</string>
+    <string name="sr_tid" formatted="false">%s:%s</string>
+    <string name="sr_steg" formatted="false">%s steg av %s%s</string>
+    <string name="sr_batteri" formatted="false">batteri %s procent%s</string>
+    <string name="sr_puls" formatted="false">puls %s slag per minut</string>
+    <string name="sr_vader" formatted="false">%s grader, %s</string>
+    <string name="sr_vader_saknas" formatted="false">väder saknas</string>
+    <string name="sr_tryck_tid" formatted="false">Tid, öppnar alarm</string>
+    <string name="sr_tryck_sek" formatted="false">Sekunder, öppnar timer</string>
+    <string name="sr_tryck_steg" formatted="false">Steg, öppnar stegvyn</string>
+    <string name="sr_tryck_puls" formatted="false">Puls, mäter puls</string>
+    <string name="sr_tryck_vader" formatted="false">Väder, öppnar väderappen</string>
+</resources>

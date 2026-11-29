@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Steg</string>
+    <string name="perm_text" formatted="false">Steg behöver tillgång till aktivitetsdata.</string>
+    <string name="perm_allow" formatted="false">Tillåt</string>
+    <string name="header_today" formatted="false">Steg i dag · %s</string>
+    <string name="no_steps" formatted="false">Inga steg ännu</string>
+    <string name="ring_steps" formatted="false">Steg</string>
+    <string name="ring_of" formatted="false">av %s</string>
+    <string name="ring_baseline" formatted="false">räknar från %s</string>
+    <string name="ring_baseline_desc" formatted="false">, räknar från %s</string>
+    <string name="ring_hint" formatted="false">timme för timme</string>
+    <string name="ring_reached" formatted="false">, målet nått</string>
+    <string name="ring_desc" formatted="false">%1$s av %2$s steg, %3$s procent%4$s</string>
+    <string name="ring_change_goal" formatted="false">Ändra mål</string>
+    <string name="hour_row" formatted="false">%1$s till %2$s, %3$s steg</string>
+    <string name="hour_row_current" formatted="false">pågående timme, %1$s till %2$s, %3$s steg</string>
+    <string name="goal_title" formatted="false">Dagsmål</string>
+    <string name="btn_done" formatted="false">Klar</string>
+    <string name="goal_up" formatted="false">Öka målet med 500</string>
+    <string name="goal_down" formatted="false">Minska målet med 500</string>
+    <string name="goal_value" formatted="false">Mål %s steg</string>
+</resources>

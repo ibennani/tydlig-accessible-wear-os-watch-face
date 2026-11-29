@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_sec" formatted="false">Show seconds</string>
+    <string name="cfg_ring" formatted="false">Show seconds ring</string>
+    <string name="cfg_spark" formatted="false">Sparkle (animated)</string>
+    <string name="sr_datum" formatted="false">%s %s %s, week %s</string>
+    <string name="sr_tid" formatted="false">%s:%s</string>
+    <string name="sr_steg" formatted="false">%s steps of %s%s</string>
+    <string name="sr_batteri" formatted="false">battery %s percent%s</string>
+    <string name="sr_puls" formatted="false">heart rate %s beats per minute</string>
+    <string name="sr_vader" formatted="false">%s degrees, %s</string>
+    <string name="sr_vader_saknas" formatted="false">weather unavailable</string>
+    <string name="sr_tryck_tid" formatted="false">Time, opens alarm</string>
+    <string name="sr_tryck_sek" formatted="false">Seconds, opens timer</string>
+    <string name="sr_tryck_steg" formatted="false">Steps, opens steps view</string>
+    <string name="sr_tryck_puls" formatted="false">Heart rate, measures heart rate</string>
+    <string name="sr_tryck_vader" formatted="false">Weather, opens weather app</string>
+</resources>
