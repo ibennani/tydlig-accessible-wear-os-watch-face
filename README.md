@@ -105,13 +105,24 @@ who use the **TalkBack** screen reader, cannot tell some colors apart, or have l
 What is built in:
 
 - **Screen reader texts** for everything that carries information, read as whole
-  sentences, for example *"Sunday 29 November, week 48"*, *"14:32"* (one unit, not digit
-  by digit), *"6 482 steps of 10 000"* or *"…, goal reached"*, *"battery 15 percent, low"*,
-  *"heart rate 71 beats per minute"*, *"minus 2 degrees, partly cloudy"*.
+  sentences. **One focus per item**, with the value and what a double-tap does together:
+
+  | TalkBack focus | Example (English) |
+  |---|---|
+  | Date and week | *"Sunday 29 November, week 48"* |
+  | Time (one unit, not digit by digit) | *"17:24, opens alarm"* |
+  | Seconds | *"Seconds, opens timer"* |
+  | Steps | *"5241 steps of 10000, opens steps view"* – adds *", goal reached"* |
+  | Battery | *"battery 69 percent"* – adds *", low"* under 20 % |
+  | Heart rate | *"heart rate 81 beats per minute, tap to measure"* |
+  | Weather | *"2 degrees, partly cloudy, opens weather"* or *"weather unavailable, opens weather"* |
+
+  Verified on the watch (Swedish): all seven are exposed to the accessibility system with
+  the values filled in.
 - **Decoration is silent**: background, rim, tick marks, seconds ring, sparkle and battery
   ring have no screen reader text.
 - **Reading order**: date → time → steps → battery → heart rate → weather.
-- **Every tap area says what it does**: "Steps, opens steps view", "Time, opens alarm" …
+- **Every tap area says what it does**, in the same focus as its value (see the table).
 - **Color is never the only signal**: the meaning of the white step count and the battery
   and heart-rate colors is also said in words (and the numbers are always shown).
 - **Contrast**: every text meets at least **7:1** against the background in all 33 color
@@ -128,6 +139,11 @@ How this was done is described in the skill's
 [accessibility guide](https://github.com/ibennani/wear-os-watch-builder/blob/main/wear-os-watch-builder/references/accessibility.md),
 including the automatic check that was run on this watch face.
 
+**Lessons learned** (also added to the skill's guide): on this watch, screen reader texts
+on full-screen `Group` elements were **not** exposed; texts on parts with tight bounds
+(for example an invisible `PartDraw` over the date) were. Combining the value and the tap
+action into one text halves the number of swipes.
+
 Status: see [Known limitations](#known-limitations). Feedback from TalkBack users is very
 welcome – please open an issue.
 
@@ -143,7 +159,7 @@ explains this step by step.
 2. Connect to the watch and install both:
    ```bash
    adb connect <watch-ip>:<connection-port>
-   adb install -r tydlig-watchface-1.0.0.apk
+   adb install -r tydlig-watchface-1.0.1.apk
    adb install -r tydlig-steps-1.0.0.apk
    ```
 3. Choose Tydlig as your watch face. On Samsung watches, sideloaded watch faces may not
@@ -205,26 +221,26 @@ licenses/                   font license
 - **Wear OS 6** (API 36) for the watch face (Watch Face Format version 4). The Steps app
   runs on Wear OS 3 and later (API 30).
 - Developed and tested on a **Samsung Galaxy Watch (SM-L705F), Wear OS 6**.
-- Tested on that watch (Swedish version): the sun calculation and colors, the seconds ring,
-  the battery ring, the step goal from Samsung Health, and the Steps app reading the
-  hardware step counter.
-- Version 1.0.0 (English + Swedish, package names `io.github.ibennani.*`) is built and
-  validated against Google's schema, but has not yet been installed on a watch.
+- Tested on that watch (Swedish): the sun calculation and colors, the seconds ring, the
+  battery ring, the step goal from Samsung Health, the tap on the steps opening the Steps
+  app, the screen reader texts (exposed with values filled in), and the Steps app reading
+  the hardware step counter. The English variant is validated against the schema; on the
+  watch only the Swedish variant has been seen so far.
 
 ## Known limitations
 
-- **TalkBack**: the screen reader texts follow Google's documentation and pass the schema
-  and the accessibility check, but have **not yet been verified with TalkBack on a watch**.
-  This will be updated after testing.
+- **TalkBack**: all seven texts are verified to be exposed on the watch (Galaxy Watch,
+  Wear OS 6, Swedish). The **spoken order** has not been verified yet: the accessibility
+  tree lists them as time, date, seconds, battery, steps, weather, heart rate, which may
+  be Samsung's own sorting. Numbers are read without a thousands separator ("5241").
 - **Tap areas**: the steps, heart rate and weather tap areas are smaller than the
-  recommended 48 × 48 dp (about 123 × 38, 64 × 31 and 80 × 28 dp, estimated for a
-  480 px, 320 dpi screen). Making them larger would make them overlap; the time and
+  recommended 48 × 48 dp (about 115 × 36, 60 × 29 and 75 × 26 dp on the test watch,
+  480 px, 340 dpi). Making them larger would make them overlap; the time and
   seconds areas are at least 48 dp.
 - **Text size**: a watch face cannot follow the watch's font size setting; Tydlig uses
   large text from the start instead. The Steps app follows the setting.
 - **Location** is estimated from the time zone (no GPS for watch faces), so places far
   apart in the same time zone get the same colors.
-- **Swedish month names** come from the watch (for example "nov." with a period).
 - **Steps app**: steps taken before the app was first opened on a day cannot be read
   ("counting from HH:MM"); the hourly bars can be a few minutes late because Android delays
   background alarms to save battery.
