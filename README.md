@@ -35,7 +35,7 @@ watch over Wi-Fi, without Android Studio or Watch Face Studio.
 | | |
 |---|---|
 | **Time** | Large bold 24-hour time; each digit sits in a fixed-width box, so the time does not jump sideways |
-| **Seconds** | A seconds ring runs around the edge in a recessed groove, with a small sparkling star at its tip; the ring fades out softly at the full minute |
+| **Seconds** | A seconds ring runs around the edge in a recessed groove, with a small sparkling star at its tip; the tip always moves, and at the full minute the old ring is eaten away clockwise from 12 in the first half second |
 | **Date and week** | "Sun 29 Nov" and "Week 48" |
 | **Steps** | Today's steps; the number turns **white** when your daily goal (from Samsung Health / the watch) is reached |
 | **Battery** | Percentage plus a thin ring that fills with the charge; the color goes from blue via green, yellow and orange to red |
@@ -236,8 +236,10 @@ licenses/                   font license
 - Tested on that watch (Swedish): the sun calculation and colors, the seconds ring, the
   battery ring, the step goal from Samsung Health, the tap on the steps opening the Steps
   app, the screen reader texts (exposed with values filled in), and the Steps app reading
-  the hardware step counter. The English variant is validated against the schema; on the
-  watch only the Swedish variant has been seen so far.
+  the hardware step counter. The seconds ring and battery ring were tested before the
+  1.0.5 layout changes (seconds hand-over at 12, tighter battery ring, heart rate and
+  weather moved); those changes are not described as tested here. The English variant is
+  validated against the schema; on the watch only the Swedish variant has been seen so far.
 
 ## Known limitations
 
@@ -247,8 +249,9 @@ licenses/                   font license
   be Samsung's own sorting. Numbers are read without a thousands separator ("5241").
 - **Tap areas**: measured on the test watch (480 px, 340 dpi), all tap areas are a little
   below the recommended 48 × 48 dp in at least one direction: time about 119 × 45,
-  seconds 45 × 45, steps 115 × 36, heart rate 60 × 29 and weather 75 × 26 dp. The layout
-  is dense, so larger areas would overlap each other.
+  seconds 45 × 45, steps 115 × 36, heart rate 60 × 29 and weather 75 × 26 dp. Version
+  1.0.5 makes the weather area narrower (about 60 × 26 dp, estimated from the layout, not
+  measured again). The layout is dense, so larger areas would overlap each other.
 - **Text size**: a watch face cannot follow the watch's font size setting; Tydlig uses
   large text from the start instead. The Steps app follows the setting.
 - **Location** is estimated from the time zone (no GPS for watch faces), so places far
