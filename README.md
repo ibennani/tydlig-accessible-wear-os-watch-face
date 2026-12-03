@@ -83,7 +83,7 @@ The background colour is calculated once a minute (it only changes with the minu
 the sun calculation is not repeated for every frame. The seconds ring and the sparkle still
 follow the seconds.
 
-**Always-on display** (version 1.0.2): only the time (HH:mm, 24 h) is shown, in grey on a
+**Always-on display** (since version 1.0.2): only the time (HH:mm, 24 h) is shown, in grey on a
 black background, in the same place as the normal time. The rest is hidden.
 
 ## The Steps app
@@ -171,8 +171,8 @@ explains this step by step.
 2. Connect to the watch and install both:
    ```bash
    adb connect <watch-ip>:<connection-port>
-   adb install -r tydlig-watchface-1.0.1.apk
-   adb install -r tydlig-steps-1.0.0.apk
+   adb install -r tydlig-watchface-1.0.5.apk
+   adb install -r tydlig-steps-1.0.1.apk
    ```
 3. Choose Tydlig as your watch face. On Samsung watches, sideloaded watch faces may not
    appear in the picker; activate it once with
@@ -233,13 +233,17 @@ licenses/                   font license
 - **Wear OS 6** (API 36) for the watch face (Watch Face Format version 4). The Steps app
   runs on Wear OS 3 and later (API 30).
 - Developed and tested on a **Samsung Galaxy Watch (SM-L705F), Wear OS 6**.
-- Tested on that watch (Swedish): the sun calculation and colors, the seconds ring, the
-  battery ring, the step goal from Samsung Health, the tap on the steps opening the Steps
-  app, the screen reader texts (exposed with values filled in), and the Steps app reading
-  the hardware step counter. The seconds ring and battery ring were tested before the
-  1.0.5 layout changes (seconds hand-over at 12, tighter battery ring, heart rate and
-  weather moved); those changes are not described as tested here. The English variant is
-  validated against the schema; on the watch only the Swedish variant has been seen so far.
+- Tested on that watch (Swedish), before version 1.0.5: the sun calculation and colors,
+  the seconds ring, the battery ring, the step goal from Samsung Health, the tap on the
+  steps opening the Steps app, the screen reader texts (exposed with values filled in),
+  and the Steps app reading the hardware step counter.
+- **Version 1.0.5 is verified on that watch** (Swedish). The author has looked at the
+  layout and approved it: the seconds hand-over at 12, the tighter battery ring, and heart
+  rate and weather moved outward. The screenshots in this README are real screenshots
+  from the watch.
+- **Not tested on the watch yet**: the always-on display; the English variant (it has
+  been shown on the watch only through a test package, and it is validated against the
+  schema); the TalkBack spoken order.
 
 ## Known limitations
 
@@ -249,8 +253,8 @@ licenses/                   font license
   be Samsung's own sorting. Numbers are read without a thousands separator ("5241").
 - **Tap areas**: measured on the test watch (480 px, 340 dpi), all tap areas are a little
   below the recommended 48 × 48 dp in at least one direction: time about 119 × 45,
-  seconds 45 × 45, steps 115 × 36, heart rate 60 × 29 and weather 75 × 26 dp. Version
-  1.0.5 makes the weather area narrower (about 60 × 26 dp, estimated from the layout, not
+  seconds 45 × 45, steps 115 × 36, heart rate 60 × 29 and weather 75 × 26 dp. The
+  weather area is now narrower than that, about 60 × 26 dp (estimated from the layout, not
   measured again). The layout is dense, so larger areas would overlap each other.
 - **Text size**: a watch face cannot follow the watch's font size setting; Tydlig uses
   large text from the start instead. The Steps app follows the setting.
