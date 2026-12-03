@@ -239,8 +239,8 @@ licenses/                   font license
   and the Steps app reading the hardware step counter.
 - **Version 1.0.5 is verified on that watch** (Swedish). The author has looked at the
   layout and approved it: the seconds hand-over at 12, the tighter battery ring, and heart
-  rate and weather moved outward. The screenshots in this README are real screenshots
-  from the watch.
+  rate and weather moved outward. The pictures in this README are renders, as the
+  captions say, not photos of the watch.
 - **Not tested on the watch yet**: the always-on display; the English variant (it has
   been shown on the watch only through a test package, and it is validated against the
   schema); the TalkBack spoken order.
