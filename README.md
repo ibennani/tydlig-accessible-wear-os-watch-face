@@ -6,8 +6,9 @@ built to be **easy to read** and **usable with the TalkBack screen reader**.
 
 ![Tydlig at night, at golden hour and at midday](docs/images/hero.png)
 
-*Renders of the watch face at night, at golden hour and at midday (step goal reached: the
-step count turns white). English labels; on a Swedish watch the labels are in Swedish.*
+*Screenshots from the watch of the face at night, at golden hour and at midday (step goal reached: the
+step count turns white). English labels and fixed sample values; the system battery icon and the
+notification dot are removed. On a Swedish watch the labels are in Swedish.*
 
 Made with **[wear-os-watch-builder](https://github.com/ibennani/wear-os-watch-builder)**, a
 skill that lets Claude design, build and install watch faces and watch apps on a Wear OS
@@ -53,6 +54,8 @@ no code: everything, including the sun calculation, is XML and expressions.
 ## Colors that follow the sun
 
 ![The watch face in eight phases of the day: night, nautical twilight, blue hour, dusk, sun on the horizon, golden hour, morning and the highest sun of the day](docs/images/day-cycle.png)
+
+*Screenshots from the watch: the eight phases are shown at the same clock time (12:00), with English labels and fixed sample values; the system battery icon and the notification dot are removed. The background of each phase is the color the watch face calculates for that phase.*
 
 The background, the seconds ring, the date, the seconds and the step count change color
 smoothly through the day. All colors have the same darkness (or lightness), so the
@@ -239,8 +242,8 @@ licenses/                   font license
   and the Steps app reading the hardware step counter.
 - **Version 1.0.5 is verified on that watch** (Swedish). The author has looked at the
   layout and approved it: the seconds hand-over at 12, the tighter battery ring, and heart
-  rate and weather moved outward. The pictures in this README are renders, as the
-  captions say, not photos of the watch.
+  rate and weather moved outward. The screenshots in this README are real screenshots
+  from the watch, except the Steps app picture, which is a render.
 - **Not tested on the watch yet**: the always-on display; the English variant (it has
   been shown on the watch only through a test package, and it is validated against the
   schema); the TalkBack spoken order.
