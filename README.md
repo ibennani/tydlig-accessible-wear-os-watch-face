@@ -174,7 +174,7 @@ explains this step by step.
 2. Connect to the watch and install both:
    ```bash
    adb connect <watch-ip>:<connection-port>
-   adb install -r tydlig-watchface-1.0.5.apk
+   adb install -r tydlig-watchface-1.0.6.apk
    adb install -r tydlig-steps-1.0.1.apk
    ```
 3. Choose Tydlig as your watch face. On Samsung watches, sideloaded watch faces may not
