@@ -23,12 +23,12 @@ gradle.taskGraph.whenReady {
 }
 
 android {
-    namespace = "io.github.ibennani.tydlig.steps"
+    namespace = "se.bennani.tydlig.steps"
     compileSdk = 36
     buildToolsVersion = "36.0.0"
 
     defaultConfig {
-        applicationId = "io.github.ibennani.tydlig.steps"
+        applicationId = "se.bennani.tydlig.steps"
         minSdk = 30
         targetSdk = 36
         versionCode = 2

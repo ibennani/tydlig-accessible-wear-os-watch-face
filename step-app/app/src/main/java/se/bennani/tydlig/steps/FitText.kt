@@ -1,4 +1,4 @@
-package io.github.ibennani.tydlig.steps
+package se.bennani.tydlig.steps
 
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.runtime.Composable

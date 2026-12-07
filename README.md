@@ -181,7 +181,7 @@ explains this step by step.
    appear in the picker; activate it once with
    ```bash
    adb shell am broadcast -a com.google.android.wearable.app.DEBUG_SURFACE \
-     --es operation set-watchface --es watchFaceId io.github.ibennani.tydlig
+     --es operation set-watchface --es watchFaceId se.bennani.tydlig
    ```
    After that it is among your favourites.
 4. Open the Steps app once (tap the step count) and allow **physical activity**.

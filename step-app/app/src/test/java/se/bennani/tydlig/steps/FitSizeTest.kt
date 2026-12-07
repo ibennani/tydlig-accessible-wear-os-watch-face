@@ -1,4 +1,4 @@
-package io.github.ibennani.tydlig.steps
+package se.bennani.tydlig.steps
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue

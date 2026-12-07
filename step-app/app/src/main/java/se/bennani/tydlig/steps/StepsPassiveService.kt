@@ -1,4 +1,4 @@
-package io.github.ibennani.tydlig.steps
+package se.bennani.tydlig.steps
 
 import androidx.health.services.client.PassiveListenerService
 import androidx.health.services.client.data.DataPointContainer

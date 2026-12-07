@@ -1,4 +1,4 @@
-package io.github.ibennani.tydlig.steps
+package se.bennani.tydlig.steps
 
 import android.Manifest
 import android.app.Application
