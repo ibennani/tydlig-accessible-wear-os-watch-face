@@ -43,7 +43,7 @@ watch over Wi-Fi, without Android Studio or Watch Face Studio.
 | **Heart rate** | Beats per minute, colored by zone (under 60, 60–79, … 180 and over) |
 | **Weather** | Temperature and a multi-colored icon (sun, moon, partly cloudy, cloudy, rain, sleet, snow, thunder, fog) |
 | **3D look** | A raised outer rim, a groove for the seconds ring and a slightly sunken dial, lit from the upper left |
-| **Taps** | Hours/minutes open alarms, seconds open the timer, steps open the Steps app, heart rate starts a measurement, weather opens the weather app |
+| **Taps** | Hours/minutes open alarms, seconds open the timer, heart rate starts a measurement, weather opens the weather app |
 | **Settings** | Show or hide the seconds, the seconds ring and the sparkle (in the watch face editor) |
 | **Languages** | English and Swedish, chosen automatically from the watch's language |
 
@@ -93,7 +93,7 @@ black background, in the same place as the normal time. The rest is hidden.
 
 ![The Steps app: a ring toward the daily goal, steps hour by hour, and a blue ring when the goal is reached](docs/images/steps-app.png)
 
-*Renders of the Steps app.* Tap the step count on the watch face to open it.
+*Renders of the Steps app.* Since watch face 1.0.7 the step count on the watch face is no longer a tap area; open the Steps app from the app list. The Steps app is not on Google Play.
 
 - A ring that fills toward your daily goal (green; **blue** when the goal is reached), the
   step count and the goal.
@@ -127,7 +127,7 @@ What is built in:
   | Date and week | *"Sunday 29 November, week 48"* |
   | Time (one unit, not digit by digit) | *"17:24, opens alarm"* |
   | Seconds | *"Seconds, opens timer"* |
-  | Steps | *"5241 steps of 10000, opens steps view"* – adds *", goal reached"* |
+  | Steps | *"5241 steps of 10000"* – adds *", goal reached"* |
   | Battery | *"battery 69 percent"* – adds *", low"* under 20 % |
   | Heart rate | *"heart rate 81 beats per minute, tap to measure"* |
   | Weather | *"2 degrees, partly cloudy, opens weather"* or *"weather unavailable, opens weather"* |
@@ -184,7 +184,7 @@ explains this step by step.
      --es operation set-watchface --es watchFaceId se.bennani.tydlig
    ```
    After that it is among your favourites.
-4. Open the Steps app once (tap the step count) and allow **physical activity**.
+4. Open the Steps app once from the app list and allow **physical activity**.
 
 Or let Claude do all of it with the
 [wear-os-watch-builder](https://github.com/ibennani/wear-os-watch-builder) skill.
@@ -256,7 +256,7 @@ licenses/                   font license
   be Samsung's own sorting. Numbers are read without a thousands separator ("5241").
 - **Tap areas**: measured on the test watch (480 px, 340 dpi), all tap areas are a little
   below the recommended 48 × 48 dp in at least one direction: time about 119 × 45,
-  seconds 45 × 45, steps 115 × 36, heart rate 60 × 29 and weather 75 × 26 dp. The
+  seconds 45 × 45, heart rate 60 × 29 and weather 75 × 26 dp. The
   weather area is now narrower than that, about 60 × 26 dp (estimated from the layout, not
   measured again). The layout is dense, so larger areas would overlap each other.
 - **Text size**: a watch face cannot follow the watch's font size setting; Tydlig uses
