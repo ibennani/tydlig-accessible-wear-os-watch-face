@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Sýna sekúndur</string>
-    <string name="cfg_ring" formatted="false">Sýna sekúnduhring</string>
     <string name="cfg_sparkle" formatted="false">Neisti (hreyfður)</string>
+    <string name="cfg_date" formatted="false">Sýna dagsetningu</string>
+    <string name="cfg_week" formatted="false">Sýna vikunúmer</string>
+    <string name="cfg_steps" formatted="false">Sýna skref</string>
+    <string name="cfg_battery" formatted="false">Sýna rafhlöðu</string>
+    <string name="cfg_heart" formatted="false">Sýna púls</string>
+    <string name="cfg_weather" formatted="false">Sýna veður</string>
+    <string name="cfg_24h" formatted="false">24 tíma klukka</string>
+    <string name="cfg_color" formatted="false">Litur</string>
+    <string name="col_sun" formatted="false">Fylgir sólinni</string>
+    <string name="col_white" formatted="false">Hvítur</string>
+    <string name="col_yellow" formatted="false">Gulur</string>
+    <string name="col_cyan" formatted="false">Grænblár</string>
+    <string name="col_green" formatted="false">Grænn</string>
+    <string name="col_pink" formatted="false">Bleikur</string>
+    <string name="col_orange" formatted="false">Appelsínugulur</string>
+    <string name="cfg_aod" formatted="false">Birta alltaf-á-skjás</string>
+    <string name="aod_normal" formatted="false">Venjuleg</string>
+    <string name="aod_dim" formatted="false">Dempuð (sparar rafhlöðu)</string>
+    <string name="aod_bright" formatted="false">Björt</string>
+    <string name="cfg_ring" formatted="false">Sekúnduhringur</string>
+    <string name="ring_smooth" formatted="false">Mjúkur</string>
+    <string name="ring_tick" formatted="false">Tifandi (sparar rafhlöðu)</string>
+    <string name="ring_off" formatted="false">Slökkt</string>
+    <string name="sr_week" formatted="false">Vika %s</string>
     <string name="sr_date" formatted="false">%s %s %s, vika %s</string>
     <string name="sr_battery" formatted="false">rafhlaða %s prósent%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, opnar vekjara</string>

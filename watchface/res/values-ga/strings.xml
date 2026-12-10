@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Taispeáin soicindí</string>
-    <string name="cfg_ring" formatted="false">Taispeáin fáinne na soicindí</string>
     <string name="cfg_sparkle" formatted="false">Drithle (beochan)</string>
+    <string name="cfg_date" formatted="false">Taispeáin an dáta</string>
+    <string name="cfg_week" formatted="false">Taispeáin uimhir na seachtaine</string>
+    <string name="cfg_steps" formatted="false">Taispeáin céimeanna</string>
+    <string name="cfg_battery" formatted="false">Taispeáin an ceallra</string>
+    <string name="cfg_heart" formatted="false">Taispeáin ráta croí</string>
+    <string name="cfg_weather" formatted="false">Taispeáin an aimsir</string>
+    <string name="cfg_24h" formatted="false">Clog 24 uair</string>
+    <string name="cfg_color" formatted="false">Dath</string>
+    <string name="col_sun" formatted="false">Leanann an ghrian</string>
+    <string name="col_white" formatted="false">Bán</string>
+    <string name="col_yellow" formatted="false">Buí</string>
+    <string name="col_cyan" formatted="false">Turcaid</string>
+    <string name="col_green" formatted="false">Glas</string>
+    <string name="col_pink" formatted="false">Bándearg</string>
+    <string name="col_orange" formatted="false">Oráiste</string>
+    <string name="cfg_aod" formatted="false">Gile an taispeáint i gcónaí</string>
+    <string name="aod_normal" formatted="false">Gnáth</string>
+    <string name="aod_dim" formatted="false">Maolaithe (sábhálann ceallra)</string>
+    <string name="aod_bright" formatted="false">Geal</string>
+    <string name="cfg_ring" formatted="false">Fáinne soicindí</string>
+    <string name="ring_smooth" formatted="false">Réidh</string>
+    <string name="ring_tick" formatted="false">Ag ticeáil (sábhálann ceallra)</string>
+    <string name="ring_off" formatted="false">As</string>
+    <string name="sr_week" formatted="false">Seachtain %s</string>
     <string name="sr_date" formatted="false">%s %s %s, seachtain %s</string>
     <string name="sr_battery" formatted="false">ceallra %s faoin gcéad%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, osclaíonn aláram</string>

@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Показувати секунди</string>
-    <string name="cfg_ring" formatted="false">Показувати кільце секунд</string>
     <string name="cfg_sparkle" formatted="false">Іскра (анімація)</string>
+    <string name="cfg_date" formatted="false">Показувати дату</string>
+    <string name="cfg_week" formatted="false">Показувати номер тижня</string>
+    <string name="cfg_steps" formatted="false">Показувати кроки</string>
+    <string name="cfg_battery" formatted="false">Показувати заряд</string>
+    <string name="cfg_heart" formatted="false">Показувати пульс</string>
+    <string name="cfg_weather" formatted="false">Показувати погоду</string>
+    <string name="cfg_24h" formatted="false">24-годинний формат</string>
+    <string name="cfg_color" formatted="false">Колір</string>
+    <string name="col_sun" formatted="false">Слідує за сонцем</string>
+    <string name="col_white" formatted="false">Білий</string>
+    <string name="col_yellow" formatted="false">Жовтий</string>
+    <string name="col_cyan" formatted="false">Бірюзовий</string>
+    <string name="col_green" formatted="false">Зелений</string>
+    <string name="col_pink" formatted="false">Рожевий</string>
+    <string name="col_orange" formatted="false">Помаранчевий</string>
+    <string name="cfg_aod" formatted="false">Яскравість постійного екрана</string>
+    <string name="aod_normal" formatted="false">Звичайна</string>
+    <string name="aod_dim" formatted="false">Приглушена (економить заряд)</string>
+    <string name="aod_bright" formatted="false">Яскрава</string>
+    <string name="cfg_ring" formatted="false">Кільце секунд</string>
+    <string name="ring_smooth" formatted="false">Плавне</string>
+    <string name="ring_tick" formatted="false">Цокаюче (економить заряд)</string>
+    <string name="ring_off" formatted="false">Вимк.</string>
+    <string name="sr_week" formatted="false">Тиждень %s</string>
     <string name="sr_date" formatted="false">%s %s %s, тиждень %s</string>
     <string name="sr_battery" formatted="false">батарея %s відсотків%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, відкриває будильник</string>

@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Prikaži sekunde</string>
-    <string name="cfg_ring" formatted="false">Prikaži obroč sekund</string>
     <string name="cfg_sparkle" formatted="false">Iskra (animirana)</string>
+    <string name="cfg_date" formatted="false">Prikaži datum</string>
+    <string name="cfg_week" formatted="false">Prikaži številko tedna</string>
+    <string name="cfg_steps" formatted="false">Prikaži korake</string>
+    <string name="cfg_battery" formatted="false">Prikaži baterijo</string>
+    <string name="cfg_heart" formatted="false">Prikaži srčni utrip</string>
+    <string name="cfg_weather" formatted="false">Prikaži vreme</string>
+    <string name="cfg_24h" formatted="false">24-urni prikaz</string>
+    <string name="cfg_color" formatted="false">Barva</string>
+    <string name="col_sun" formatted="false">Sledi soncu</string>
+    <string name="col_white" formatted="false">Bela</string>
+    <string name="col_yellow" formatted="false">Rumena</string>
+    <string name="col_cyan" formatted="false">Turkizna</string>
+    <string name="col_green" formatted="false">Zelena</string>
+    <string name="col_pink" formatted="false">Rožnata</string>
+    <string name="col_orange" formatted="false">Oranžna</string>
+    <string name="cfg_aod" formatted="false">Svetlost vedno vklopljenega zaslona</string>
+    <string name="aod_normal" formatted="false">Običajna</string>
+    <string name="aod_dim" formatted="false">Zatemnjena (varčuje z baterijo)</string>
+    <string name="aod_bright" formatted="false">Svetla</string>
+    <string name="cfg_ring" formatted="false">Obroč sekund</string>
+    <string name="ring_smooth" formatted="false">Gladek</string>
+    <string name="ring_tick" formatted="false">Tiktakajoč (varčuje z baterijo)</string>
+    <string name="ring_off" formatted="false">Izklopljeno</string>
+    <string name="sr_week" formatted="false">Teden %s</string>
     <string name="sr_date" formatted="false">%s %s %s, teden %s</string>
     <string name="sr_battery" formatted="false">baterija %s odstotkov%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, odpre budilko</string>

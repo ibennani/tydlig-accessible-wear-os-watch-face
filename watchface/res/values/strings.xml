@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Show seconds</string>
-    <string name="cfg_ring" formatted="false">Show seconds ring</string>
     <string name="cfg_sparkle" formatted="false">Sparkle (animated)</string>
+    <string name="cfg_date" formatted="false">Show date</string>
+    <string name="cfg_week" formatted="false">Show week number</string>
+    <string name="cfg_steps" formatted="false">Show steps</string>
+    <string name="cfg_battery" formatted="false">Show battery</string>
+    <string name="cfg_heart" formatted="false">Show heart rate</string>
+    <string name="cfg_weather" formatted="false">Show weather</string>
+    <string name="cfg_24h" formatted="false">24-hour clock</string>
+    <string name="cfg_color" formatted="false">Color</string>
+    <string name="col_sun" formatted="false">Follows the sun</string>
+    <string name="col_white" formatted="false">White</string>
+    <string name="col_yellow" formatted="false">Yellow</string>
+    <string name="col_cyan" formatted="false">Turquoise</string>
+    <string name="col_green" formatted="false">Green</string>
+    <string name="col_pink" formatted="false">Pink</string>
+    <string name="col_orange" formatted="false">Orange</string>
+    <string name="cfg_aod" formatted="false">Always-on brightness</string>
+    <string name="aod_normal" formatted="false">Normal</string>
+    <string name="aod_dim" formatted="false">Dimmed (saves battery)</string>
+    <string name="aod_bright" formatted="false">Bright</string>
+    <string name="cfg_ring" formatted="false">Seconds ring</string>
+    <string name="ring_smooth" formatted="false">Smooth</string>
+    <string name="ring_tick" formatted="false">Ticking (saves battery)</string>
+    <string name="ring_off" formatted="false">Off</string>
+    <string name="sr_week" formatted="false">Week %s</string>
     <string name="sr_date" formatted="false">%s %s %s, week %s</string>
     <string name="sr_battery" formatted="false">battery %s percent%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, opens alarm</string>

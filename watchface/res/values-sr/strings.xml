@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Прикажи секунде</string>
-    <string name="cfg_ring" formatted="false">Прикажи прстен секунди</string>
     <string name="cfg_sparkle" formatted="false">Искра (анимирана)</string>
+    <string name="cfg_date" formatted="false">Прикажи датум</string>
+    <string name="cfg_week" formatted="false">Прикажи број недеље</string>
+    <string name="cfg_steps" formatted="false">Прикажи кораке</string>
+    <string name="cfg_battery" formatted="false">Прикажи батерију</string>
+    <string name="cfg_heart" formatted="false">Прикажи пулс</string>
+    <string name="cfg_weather" formatted="false">Прикажи време</string>
+    <string name="cfg_24h" formatted="false">24-часовни приказ</string>
+    <string name="cfg_color" formatted="false">Боја</string>
+    <string name="col_sun" formatted="false">Прати сунце</string>
+    <string name="col_white" formatted="false">Бела</string>
+    <string name="col_yellow" formatted="false">Жута</string>
+    <string name="col_cyan" formatted="false">Тиркизна</string>
+    <string name="col_green" formatted="false">Зелена</string>
+    <string name="col_pink" formatted="false">Розе</string>
+    <string name="col_orange" formatted="false">Наранџаста</string>
+    <string name="cfg_aod" formatted="false">Осветљеност увек укљученог екрана</string>
+    <string name="aod_normal" formatted="false">Нормална</string>
+    <string name="aod_dim" formatted="false">Пригушена (штеди батерију)</string>
+    <string name="aod_bright" formatted="false">Светла</string>
+    <string name="cfg_ring" formatted="false">Прстен секунди</string>
+    <string name="ring_smooth" formatted="false">Гладак</string>
+    <string name="ring_tick" formatted="false">Откуцаји (штеди батерију)</string>
+    <string name="ring_off" formatted="false">Искључено</string>
+    <string name="sr_week" formatted="false">Недеља %s</string>
     <string name="sr_date" formatted="false">%s %s %s, недеља %s</string>
     <string name="sr_battery" formatted="false">батерија %s процената%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, отвара аларм</string>

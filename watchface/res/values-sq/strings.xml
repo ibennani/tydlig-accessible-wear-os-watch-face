@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Shfaq sekondat</string>
-    <string name="cfg_ring" formatted="false">Shfaq unazën e sekondave</string>
     <string name="cfg_sparkle" formatted="false">Shkëndijë (e animuar)</string>
+    <string name="cfg_date" formatted="false">Shfaq datën</string>
+    <string name="cfg_week" formatted="false">Shfaq numrin e javës</string>
+    <string name="cfg_steps" formatted="false">Shfaq hapat</string>
+    <string name="cfg_battery" formatted="false">Shfaq baterinë</string>
+    <string name="cfg_heart" formatted="false">Shfaq pulsin</string>
+    <string name="cfg_weather" formatted="false">Shfaq motin</string>
+    <string name="cfg_24h" formatted="false">Ora 24-orëshe</string>
+    <string name="cfg_color" formatted="false">Ngjyra</string>
+    <string name="col_sun" formatted="false">Ndjek diellin</string>
+    <string name="col_white" formatted="false">E bardhë</string>
+    <string name="col_yellow" formatted="false">E verdhë</string>
+    <string name="col_cyan" formatted="false">Bruz</string>
+    <string name="col_green" formatted="false">E gjelbër</string>
+    <string name="col_pink" formatted="false">Rozë</string>
+    <string name="col_orange" formatted="false">Portokalli</string>
+    <string name="cfg_aod" formatted="false">Ndriçimi i ekranit gjithmonë aktiv</string>
+    <string name="aod_normal" formatted="false">Normal</string>
+    <string name="aod_dim" formatted="false">I zbehur (kursen baterinë)</string>
+    <string name="aod_bright" formatted="false">I ndritshëm</string>
+    <string name="cfg_ring" formatted="false">Unaza e sekondave</string>
+    <string name="ring_smooth" formatted="false">E butë</string>
+    <string name="ring_tick" formatted="false">Me tik-tak (kursen baterinë)</string>
+    <string name="ring_off" formatted="false">Joaktive</string>
+    <string name="sr_week" formatted="false">Java %s</string>
     <string name="sr_date" formatted="false">%s %s %s, java %s</string>
     <string name="sr_battery" formatted="false">bateria %s për qind%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, hap alarmin</string>

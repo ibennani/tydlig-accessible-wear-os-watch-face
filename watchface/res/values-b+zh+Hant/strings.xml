@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">顯示秒數</string>
+    <string name="cfg_sparkle" formatted="false">閃光（動畫）</string>
+    <string name="cfg_date" formatted="false">顯示日期</string>
+    <string name="cfg_week" formatted="false">顯示週數</string>
+    <string name="cfg_steps" formatted="false">顯示步數</string>
+    <string name="cfg_battery" formatted="false">顯示電量</string>
+    <string name="cfg_heart" formatted="false">顯示心率</string>
+    <string name="cfg_weather" formatted="false">顯示天氣</string>
+    <string name="cfg_24h" formatted="false">24 小時制</string>
+    <string name="cfg_color" formatted="false">顏色</string>
+    <string name="col_sun" formatted="false">跟隨太陽</string>
+    <string name="col_white" formatted="false">白色</string>
+    <string name="col_yellow" formatted="false">黃色</string>
+    <string name="col_cyan" formatted="false">青綠色</string>
+    <string name="col_green" formatted="false">綠色</string>
+    <string name="col_pink" formatted="false">粉紅色</string>
+    <string name="col_orange" formatted="false">橘色</string>
+    <string name="cfg_aod" formatted="false">螢幕常亮亮度</string>
+    <string name="aod_normal" formatted="false">正常</string>
+    <string name="aod_dim" formatted="false">調暗（省電）</string>
+    <string name="aod_bright" formatted="false">調亮</string>
+    <string name="cfg_ring" formatted="false">秒環</string>
+    <string name="ring_smooth" formatted="false">平滑</string>
+    <string name="ring_tick" formatted="false">跳動（省電）</string>
+    <string name="ring_off" formatted="false">關閉</string>
+    <string name="sr_week" formatted="false">第%s週</string>
+    <string name="sr_date" formatted="false">%s%s日 %s，第%s週</string>
+    <string name="sr_battery" formatted="false">電量百分之%s%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s，開啟鬧鐘</string>
+    <string name="sr_tap_seconds" formatted="false">秒數，開啟計時器</string>
+    <string name="sr_steps" formatted="false">%s步，目標%s步%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">心率每分鐘%s下，輕觸即可測量</string>
+    <string name="sr_tap_weather" formatted="false">%s度，%s，開啟天氣</string>
+    <string name="sr_tap_weather_missing" formatted="false">無天氣資訊，開啟天氣</string>
+</resources>

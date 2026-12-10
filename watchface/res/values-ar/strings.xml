@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">إظهار الثواني</string>
-    <string name="cfg_ring" formatted="false">إظهار حلقة الثواني</string>
     <string name="cfg_sparkle" formatted="false">بريق (متحرك)</string>
+    <string name="cfg_date" formatted="false">إظهار التاريخ</string>
+    <string name="cfg_week" formatted="false">إظهار رقم الأسبوع</string>
+    <string name="cfg_steps" formatted="false">إظهار الخطوات</string>
+    <string name="cfg_battery" formatted="false">إظهار البطارية</string>
+    <string name="cfg_heart" formatted="false">إظهار نبض القلب</string>
+    <string name="cfg_weather" formatted="false">إظهار الطقس</string>
+    <string name="cfg_24h" formatted="false">نظام 24 ساعة</string>
+    <string name="cfg_color" formatted="false">اللون</string>
+    <string name="col_sun" formatted="false">يتبع الشمس</string>
+    <string name="col_white" formatted="false">أبيض</string>
+    <string name="col_yellow" formatted="false">أصفر</string>
+    <string name="col_cyan" formatted="false">فيروزي</string>
+    <string name="col_green" formatted="false">أخضر</string>
+    <string name="col_pink" formatted="false">وردي</string>
+    <string name="col_orange" formatted="false">برتقالي</string>
+    <string name="cfg_aod" formatted="false">سطوع الشاشة الدائمة</string>
+    <string name="aod_normal" formatted="false">عادي</string>
+    <string name="aod_dim" formatted="false">خافت (يوفر البطارية)</string>
+    <string name="aod_bright" formatted="false">ساطع</string>
+    <string name="cfg_ring" formatted="false">حلقة الثواني</string>
+    <string name="ring_smooth" formatted="false">سلسة</string>
+    <string name="ring_tick" formatted="false">متقطعة (توفر البطارية)</string>
+    <string name="ring_off" formatted="false">إيقاف</string>
+    <string name="sr_week" formatted="false">الأسبوع %s</string>
     <string name="sr_date" formatted="false">%s %s %s، الأسبوع %s</string>
     <string name="sr_battery" formatted="false">البطارية %s بالمئة%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s، يفتح المنبّه</string>

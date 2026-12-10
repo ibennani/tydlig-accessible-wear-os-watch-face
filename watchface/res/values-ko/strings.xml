@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">초 표시</string>
-    <string name="cfg_ring" formatted="false">초 링 표시</string>
     <string name="cfg_sparkle" formatted="false">반짝임(애니메이션)</string>
+    <string name="cfg_date" formatted="false">날짜 표시</string>
+    <string name="cfg_week" formatted="false">주 번호 표시</string>
+    <string name="cfg_steps" formatted="false">걸음 수 표시</string>
+    <string name="cfg_battery" formatted="false">배터리 표시</string>
+    <string name="cfg_heart" formatted="false">심박수 표시</string>
+    <string name="cfg_weather" formatted="false">날씨 표시</string>
+    <string name="cfg_24h" formatted="false">24시간제</string>
+    <string name="cfg_color" formatted="false">색상</string>
+    <string name="col_sun" formatted="false">태양 따라가기</string>
+    <string name="col_white" formatted="false">흰색</string>
+    <string name="col_yellow" formatted="false">노란색</string>
+    <string name="col_cyan" formatted="false">청록색</string>
+    <string name="col_green" formatted="false">초록색</string>
+    <string name="col_pink" formatted="false">분홍색</string>
+    <string name="col_orange" formatted="false">주황색</string>
+    <string name="cfg_aod" formatted="false">AOD 밝기</string>
+    <string name="aod_normal" formatted="false">보통</string>
+    <string name="aod_dim" formatted="false">어둡게(배터리 절약)</string>
+    <string name="aod_bright" formatted="false">밝게</string>
+    <string name="cfg_ring" formatted="false">초 링</string>
+    <string name="ring_smooth" formatted="false">부드럽게</string>
+    <string name="ring_tick" formatted="false">틱(배터리 절약)</string>
+    <string name="ring_off" formatted="false">끄기</string>
+    <string name="sr_week" formatted="false">%s주차</string>
     <string name="sr_date" formatted="false">%s %s일 %s, %s주차</string>
     <string name="sr_battery" formatted="false">배터리 %s퍼센트%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, 알람 열기</string>

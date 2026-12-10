@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">הצגת שניות</string>
+    <string name="cfg_sparkle" formatted="false">ניצוץ (מונפש)</string>
+    <string name="cfg_date" formatted="false">הצגת תאריך</string>
+    <string name="cfg_week" formatted="false">הצגת מספר שבוע</string>
+    <string name="cfg_steps" formatted="false">הצגת צעדים</string>
+    <string name="cfg_battery" formatted="false">הצגת סוללה</string>
+    <string name="cfg_heart" formatted="false">הצגת דופק</string>
+    <string name="cfg_weather" formatted="false">הצגת מזג אוויר</string>
+    <string name="cfg_24h" formatted="false">שעון 24 שעות</string>
+    <string name="cfg_color" formatted="false">צבע</string>
+    <string name="col_sun" formatted="false">עוקב אחרי השמש</string>
+    <string name="col_white" formatted="false">לבן</string>
+    <string name="col_yellow" formatted="false">צהוב</string>
+    <string name="col_cyan" formatted="false">טורקיז</string>
+    <string name="col_green" formatted="false">ירוק</string>
+    <string name="col_pink" formatted="false">ורוד</string>
+    <string name="col_orange" formatted="false">כתום</string>
+    <string name="cfg_aod" formatted="false">בהירות תצוגה תמידית</string>
+    <string name="aod_normal" formatted="false">רגילה</string>
+    <string name="aod_dim" formatted="false">מעומעמת (חוסך סוללה)</string>
+    <string name="aod_bright" formatted="false">בהירה</string>
+    <string name="cfg_ring" formatted="false">טבעת שניות</string>
+    <string name="ring_smooth" formatted="false">רציפה</string>
+    <string name="ring_tick" formatted="false">מתקתקת (חוסך סוללה)</string>
+    <string name="ring_off" formatted="false">כבויה</string>
+    <string name="sr_week" formatted="false">שבוע %s</string>
+    <string name="sr_date" formatted="false">%s %s %s, שבוע %s</string>
+    <string name="sr_battery" formatted="false">סוללה %s אחוז%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, פותח שעון מעורר</string>
+    <string name="sr_tap_seconds" formatted="false">שניות, פותח טיימר</string>
+    <string name="sr_steps" formatted="false">%s צעדים מתוך %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">דופק %s פעימות לדקה, הקש למדידה</string>
+    <string name="sr_tap_weather" formatted="false">%s מעלות, %s, פותח מזג אוויר</string>
+    <string name="sr_tap_weather_missing" formatted="false">אין נתוני מזג אוויר, פותח מזג אוויר</string>
+</resources>

@@ -44,8 +44,8 @@ watch over Wi-Fi, without Android Studio or Watch Face Studio.
 | **Weather** | Temperature and a multi-colored icon (sun, moon, partly cloudy, cloudy, rain, sleet, snow, thunder, fog) |
 | **3D look** | A raised outer rim, a groove for the seconds ring and a slightly sunken dial, lit from the upper left |
 | **Taps** | Hours/minutes open alarms, seconds open the timer, heart rate starts a measurement, weather opens the weather app |
-| **Settings** | Show or hide the seconds, the seconds ring and the sparkle (in the watch face editor) |
-| **Languages** | 38 languages, chosen automatically from the watch's language: Albanian, Arabic, Bosnian, Bulgarian, Catalan, Chinese (Simplified), Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Icelandic, Irish, Italian, Japanese, Korean, Latvian, Lithuanian, Macedonian, Maltese, Norwegian Bokmål, Polish, Portuguese, Romanian, Russian, Serbian, Slovak, Slovenian, Spanish, Swedish, Turkish and Ukrainian. The date follows each language's own format, and the week and date lines get a font size that fits the longest weekday and month in that language |
+| **Settings** | In the watch face editor: color (follows the sun, or a fixed white, yellow, turquoise, green, pink or orange); show or hide the seconds, the sparkle, the date, the week number, the steps, the battery, the heart rate and the weather; seconds ring smooth, ticking (saves battery) or off; 24- or 12-hour clock; always-on brightness normal, dimmed (saves battery) or bright. The defaults look exactly like the face did before these settings existed |
+| **Languages** | 46 languages, chosen automatically from the watch's language: Albanian, Arabic, Bosnian, Bulgarian, Catalan, Chinese (Simplified), Chinese (Traditional), Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Irish, Italian, Japanese, Korean, Latvian, Lithuanian, Macedonian, Malay, Maltese, Norwegian Bokmål, Polish, Portuguese (Portugal and Brazil), Romanian, Russian, Serbian, Slovak, Slovenian, Spanish, Swedish, Thai, Turkish, Ukrainian and Vietnamese. The date follows each language's own format, and the week and date lines get a font size that fits the longest weekday and month in that language |
 
 The watch face is written directly in Google's
 [Watch Face Format](https://developer.android.com/training/wearables/wff) (version 4). It has
@@ -148,7 +148,7 @@ What is built in:
   each hour as one item ("08 to 09, 1 430 steps"), the goal buttons as "Increase the goal
   by 500" / "Decrease …", and the text follows the watch's font size (it shrinks to fit
   inside the ring if needed).
-- **Languages**: the labels and every TalkBack text are translated into all 38 languages, so TalkBack pronounces them correctly.
+- **Languages**: the labels and every TalkBack text are translated into all 46 languages, so TalkBack pronounces them correctly.
 
 How this was done is described in the skill's
 [accessibility guide](https://github.com/ibennani/wear-os-watch-builder/blob/main/wear-os-watch-builder/references/accessibility.md),
@@ -248,7 +248,7 @@ licenses/                   font license
   layout and approved it: the seconds hand-over at 12, the tighter battery ring, and heart
   rate and weather moved outward. The screenshots in this README are real screenshots
   from the watch, except the Steps app picture, which is a render.
-- **Not tested on the watch yet**: the 36 languages added in version 1.0.8 (their font sizes are calculated, not seen on a watch); the always-on display; the English variant (it has
+- **Not tested on the watch yet**: the 36 languages added in version 1.0.8 and the 8 added in 1.0.9 (their font sizes are calculated, not seen on a watch); the always-on display; the English variant (it has
   been shown on the watch only through a test package, and it is validated against the
   schema); the TalkBack spoken order.
 

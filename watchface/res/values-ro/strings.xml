@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Afișează secundele</string>
-    <string name="cfg_ring" formatted="false">Afișează inelul secundelor</string>
     <string name="cfg_sparkle" formatted="false">Scânteie (animată)</string>
+    <string name="cfg_date" formatted="false">Afișează data</string>
+    <string name="cfg_week" formatted="false">Afișează numărul săptămânii</string>
+    <string name="cfg_steps" formatted="false">Afișează pașii</string>
+    <string name="cfg_battery" formatted="false">Afișează bateria</string>
+    <string name="cfg_heart" formatted="false">Afișează pulsul</string>
+    <string name="cfg_weather" formatted="false">Afișează vremea</string>
+    <string name="cfg_24h" formatted="false">Format de 24 de ore</string>
+    <string name="cfg_color" formatted="false">Culoare</string>
+    <string name="col_sun" formatted="false">Urmează soarele</string>
+    <string name="col_white" formatted="false">Alb</string>
+    <string name="col_yellow" formatted="false">Galben</string>
+    <string name="col_cyan" formatted="false">Turcoaz</string>
+    <string name="col_green" formatted="false">Verde</string>
+    <string name="col_pink" formatted="false">Roz</string>
+    <string name="col_orange" formatted="false">Portocaliu</string>
+    <string name="cfg_aod" formatted="false">Luminozitatea ecranului mereu activ</string>
+    <string name="aod_normal" formatted="false">Normală</string>
+    <string name="aod_dim" formatted="false">Redusă (economisește bateria)</string>
+    <string name="aod_bright" formatted="false">Ridicată</string>
+    <string name="cfg_ring" formatted="false">Inelul secundelor</string>
+    <string name="ring_smooth" formatted="false">Fluid</string>
+    <string name="ring_tick" formatted="false">Sacadat (economisește bateria)</string>
+    <string name="ring_off" formatted="false">Dezactivat</string>
+    <string name="sr_week" formatted="false">Săptămâna %s</string>
     <string name="sr_date" formatted="false">%s %s %s, săptămâna %s</string>
     <string name="sr_battery" formatted="false">baterie %s la sută%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, deschide alarmele</string>

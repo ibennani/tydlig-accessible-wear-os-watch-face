@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Näytä sekunnit</string>
-    <string name="cfg_ring" formatted="false">Näytä sekuntirengas</string>
     <string name="cfg_sparkle" formatted="false">Kipinä (animoitu)</string>
+    <string name="cfg_date" formatted="false">Näytä päivämäärä</string>
+    <string name="cfg_week" formatted="false">Näytä viikkonumero</string>
+    <string name="cfg_steps" formatted="false">Näytä askeleet</string>
+    <string name="cfg_battery" formatted="false">Näytä akku</string>
+    <string name="cfg_heart" formatted="false">Näytä syke</string>
+    <string name="cfg_weather" formatted="false">Näytä sää</string>
+    <string name="cfg_24h" formatted="false">24 tunnin kello</string>
+    <string name="cfg_color" formatted="false">Väri</string>
+    <string name="col_sun" formatted="false">Seuraa aurinkoa</string>
+    <string name="col_white" formatted="false">Valkoinen</string>
+    <string name="col_yellow" formatted="false">Keltainen</string>
+    <string name="col_cyan" formatted="false">Turkoosi</string>
+    <string name="col_green" formatted="false">Vihreä</string>
+    <string name="col_pink" formatted="false">Vaaleanpunainen</string>
+    <string name="col_orange" formatted="false">Oranssi</string>
+    <string name="cfg_aod" formatted="false">Aina päällä -näytön kirkkaus</string>
+    <string name="aod_normal" formatted="false">Normaali</string>
+    <string name="aod_dim" formatted="false">Himmennetty (säästää akkua)</string>
+    <string name="aod_bright" formatted="false">Kirkas</string>
+    <string name="cfg_ring" formatted="false">Sekuntirengas</string>
+    <string name="ring_smooth" formatted="false">Liukuva</string>
+    <string name="ring_tick" formatted="false">Tikittävä (säästää akkua)</string>
+    <string name="ring_off" formatted="false">Pois</string>
+    <string name="sr_week" formatted="false">Viikko %s</string>
     <string name="sr_date" formatted="false">%s %s %s, viikko %s</string>
     <string name="sr_battery" formatted="false">akku %s prosenttia%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, avaa hälytykset</string>

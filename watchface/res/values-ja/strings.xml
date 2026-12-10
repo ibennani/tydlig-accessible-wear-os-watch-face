@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">秒を表示</string>
-    <string name="cfg_ring" formatted="false">秒リングを表示</string>
     <string name="cfg_sparkle" formatted="false">きらめき（アニメーション）</string>
+    <string name="cfg_date" formatted="false">日付を表示</string>
+    <string name="cfg_week" formatted="false">週番号を表示</string>
+    <string name="cfg_steps" formatted="false">歩数を表示</string>
+    <string name="cfg_battery" formatted="false">バッテリーを表示</string>
+    <string name="cfg_heart" formatted="false">心拍数を表示</string>
+    <string name="cfg_weather" formatted="false">天気を表示</string>
+    <string name="cfg_24h" formatted="false">24時間表示</string>
+    <string name="cfg_color" formatted="false">色</string>
+    <string name="col_sun" formatted="false">太陽に合わせる</string>
+    <string name="col_white" formatted="false">白</string>
+    <string name="col_yellow" formatted="false">黄</string>
+    <string name="col_cyan" formatted="false">ターコイズ</string>
+    <string name="col_green" formatted="false">緑</string>
+    <string name="col_pink" formatted="false">ピンク</string>
+    <string name="col_orange" formatted="false">オレンジ</string>
+    <string name="cfg_aod" formatted="false">常時表示の明るさ</string>
+    <string name="aod_normal" formatted="false">標準</string>
+    <string name="aod_dim" formatted="false">暗め（バッテリー節約）</string>
+    <string name="aod_bright" formatted="false">明るめ</string>
+    <string name="cfg_ring" formatted="false">秒リング</string>
+    <string name="ring_smooth" formatted="false">なめらか</string>
+    <string name="ring_tick" formatted="false">刻み（バッテリー節約）</string>
+    <string name="ring_off" formatted="false">オフ</string>
+    <string name="sr_week" formatted="false">第%s週</string>
     <string name="sr_date" formatted="false">%s%s日 %s、第%s週</string>
     <string name="sr_battery" formatted="false">電池 %s パーセント%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s、アラームを開く</string>
