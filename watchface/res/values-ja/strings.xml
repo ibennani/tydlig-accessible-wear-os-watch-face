@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">秒を表示</string>
+    <string name="cfg_ring" formatted="false">秒リングを表示</string>
+    <string name="cfg_sparkle" formatted="false">きらめき（アニメーション）</string>
+    <string name="sr_date" formatted="false">%s%s日 %s、第%s週</string>
+    <string name="sr_battery" formatted="false">電池 %s パーセント%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s、アラームを開く</string>
+    <string name="sr_tap_seconds" formatted="false">秒、タイマーを開く</string>
+    <string name="sr_steps" formatted="false">%s歩、目標%s歩%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">心拍数 毎分%s回、タップして測定</string>
+    <string name="sr_tap_weather" formatted="false">%s度、%s、天気を開く</string>
+    <string name="sr_tap_weather_missing" formatted="false">天気情報なし、天気を開く</string>
+</resources>

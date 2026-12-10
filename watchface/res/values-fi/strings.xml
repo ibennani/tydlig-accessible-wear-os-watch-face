@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Näytä sekunnit</string>
+    <string name="cfg_ring" formatted="false">Näytä sekuntirengas</string>
+    <string name="cfg_sparkle" formatted="false">Kipinä (animoitu)</string>
+    <string name="sr_date" formatted="false">%s %s %s, viikko %s</string>
+    <string name="sr_battery" formatted="false">akku %s prosenttia%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, avaa hälytykset</string>
+    <string name="sr_tap_seconds" formatted="false">Sekunnit, avaa ajastimen</string>
+    <string name="sr_steps" formatted="false">%s askelta / %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">syke %s lyöntiä minuutissa, mittaa napauttamalla</string>
+    <string name="sr_tap_weather" formatted="false">%s astetta, %s, avaa sään</string>
+    <string name="sr_tap_weather_missing" formatted="false">säätietoja ei ole, avaa sään</string>
+</resources>

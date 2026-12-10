@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Показывать секунды</string>
+    <string name="cfg_ring" formatted="false">Показывать кольцо секунд</string>
+    <string name="cfg_sparkle" formatted="false">Искра (анимация)</string>
+    <string name="sr_date" formatted="false">%s %s %s, неделя %s</string>
+    <string name="sr_battery" formatted="false">батарея %s процентов%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, открывает будильник</string>
+    <string name="sr_tap_seconds" formatted="false">Секунды, открывает таймер</string>
+    <string name="sr_steps" formatted="false">%s шагов из %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">пульс %s ударов в минуту, нажмите, чтобы измерить</string>
+    <string name="sr_tap_weather" formatted="false">%s градусов, %s, открывает погоду</string>
+    <string name="sr_tap_weather_missing" formatted="false">погода недоступна, открывает погоду</string>
+</resources>

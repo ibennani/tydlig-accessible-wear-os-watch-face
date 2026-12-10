@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Seconden tonen</string>
+    <string name="cfg_ring" formatted="false">Secondenring tonen</string>
+    <string name="cfg_sparkle" formatted="false">Fonkeling (geanimeerd)</string>
+    <string name="sr_date" formatted="false">%s %s %s, week %s</string>
+    <string name="sr_battery" formatted="false">batterij %s procent%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, opent wekker</string>
+    <string name="sr_tap_seconds" formatted="false">Seconden, opent timer</string>
+    <string name="sr_steps" formatted="false">%s stappen van %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">hartslag %s slagen per minuut, tik om te meten</string>
+    <string name="sr_tap_weather" formatted="false">%s graden, %s, opent weer</string>
+    <string name="sr_tap_weather_missing" formatted="false">weer niet beschikbaar, opent weer</string>
+</resources>

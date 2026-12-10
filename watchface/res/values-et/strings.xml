@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Näita sekundeid</string>
+    <string name="cfg_ring" formatted="false">Näita sekundirõngast</string>
+    <string name="cfg_sparkle" formatted="false">Säde (animeeritud)</string>
+    <string name="sr_date" formatted="false">%s %s %s, nädal %s</string>
+    <string name="sr_battery" formatted="false">aku %s protsenti%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, avab äratuse</string>
+    <string name="sr_tap_seconds" formatted="false">Sekundid, avab taimeri</string>
+    <string name="sr_steps" formatted="false">%s sammu %s-st%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">pulss %s lööki minutis, puuduta mõõtmiseks</string>
+    <string name="sr_tap_weather" formatted="false">%s kraadi, %s, avab ilma</string>
+    <string name="sr_tap_weather_missing" formatted="false">ilm pole saadaval, avab ilma</string>
+</resources>

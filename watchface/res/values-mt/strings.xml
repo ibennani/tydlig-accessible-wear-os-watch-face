@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Uri s-sekondi</string>
+    <string name="cfg_ring" formatted="false">Uri ċ-ċirku tas-sekondi</string>
+    <string name="cfg_sparkle" formatted="false">Xrara (animata)</string>
+    <string name="sr_date" formatted="false">%s %s %s, ġimgħa %s</string>
+    <string name="sr_battery" formatted="false">batterija %s fil-mija%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, jiftaħ l-allarm</string>
+    <string name="sr_tap_seconds" formatted="false">Sekondi, jiftaħ it-tajmer</string>
+    <string name="sr_steps" formatted="false">%s passi minn %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">polz %s taħbita kull minuta, agħfas biex tkejjel</string>
+    <string name="sr_tap_weather" formatted="false">%s gradi, %s, jiftaħ it-temp</string>
+    <string name="sr_tap_weather_missing" formatted="false">it-temp mhux disponibbli, jiftaħ it-temp</string>
+</resources>

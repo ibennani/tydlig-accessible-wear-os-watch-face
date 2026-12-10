@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Показувати секунди</string>
+    <string name="cfg_ring" formatted="false">Показувати кільце секунд</string>
+    <string name="cfg_sparkle" formatted="false">Іскра (анімація)</string>
+    <string name="sr_date" formatted="false">%s %s %s, тиждень %s</string>
+    <string name="sr_battery" formatted="false">батарея %s відсотків%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, відкриває будильник</string>
+    <string name="sr_tap_seconds" formatted="false">Секунди, відкриває таймер</string>
+    <string name="sr_steps" formatted="false">%s кроків із %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">пульс %s ударів за хвилину, торкніться, щоб виміряти</string>
+    <string name="sr_tap_weather" formatted="false">%s градусів, %s, відкриває погоду</string>
+    <string name="sr_tap_weather_missing" formatted="false">погода недоступна, відкриває погоду</string>
+</resources>

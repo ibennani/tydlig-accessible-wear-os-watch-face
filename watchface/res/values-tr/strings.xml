@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Saniyeleri göster</string>
+    <string name="cfg_ring" formatted="false">Saniye halkasını göster</string>
+    <string name="cfg_sparkle" formatted="false">Parıltı (animasyonlu)</string>
+    <string name="sr_date" formatted="false">%s %s %s, hafta %s</string>
+    <string name="sr_battery" formatted="false">pil yüzde %s%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, alarmı açar</string>
+    <string name="sr_tap_seconds" formatted="false">Saniyeler, zamanlayıcıyı açar</string>
+    <string name="sr_steps" formatted="false">%s / %s adım%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">nabız dakikada %s atım, ölçmek için dokunun</string>
+    <string name="sr_tap_weather" formatted="false">%s derece, %s, hava durumunu açar</string>
+    <string name="sr_tap_weather_missing" formatted="false">hava durumu yok, hava durumunu açar</string>
+</resources>
