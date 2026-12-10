@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Afișează secundele</string>
+    <string name="cfg_ring" formatted="false">Afișează inelul secundelor</string>
+    <string name="cfg_sparkle" formatted="false">Scânteie (animată)</string>
+    <string name="sr_date" formatted="false">%s %s %s, săptămâna %s</string>
+    <string name="sr_battery" formatted="false">baterie %s la sută%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, deschide alarmele</string>
+    <string name="sr_tap_seconds" formatted="false">Secunde, deschide cronometrul</string>
+    <string name="sr_steps" formatted="false">%s pași din %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">puls %s bătăi pe minut, atingeți pentru a măsura</string>
+    <string name="sr_tap_weather" formatted="false">%s grade, %s, deschide vremea</string>
+    <string name="sr_tap_weather_missing" formatted="false">vremea nu este disponibilă, deschide vremea</string>
+</resources>

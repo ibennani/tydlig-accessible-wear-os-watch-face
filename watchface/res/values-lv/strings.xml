@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Rādīt sekundes</string>
+    <string name="cfg_ring" formatted="false">Rādīt sekunžu gredzenu</string>
+    <string name="cfg_sparkle" formatted="false">Dzirkstele (animēta)</string>
+    <string name="sr_date" formatted="false">%s %s %s, nedēļa %s</string>
+    <string name="sr_battery" formatted="false">akumulators %s procenti%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, atver modinātāju</string>
+    <string name="sr_tap_seconds" formatted="false">Sekundes, atver taimeri</string>
+    <string name="sr_steps" formatted="false">%s soļi no %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">pulss %s sitieni minūtē, pieskarieties, lai mērītu</string>
+    <string name="sr_tap_weather" formatted="false">%s grādi, %s, atver laikapstākļus</string>
+    <string name="sr_tap_weather_missing" formatted="false">laikapstākļi nav pieejami, atver laikapstākļus</string>
+</resources>

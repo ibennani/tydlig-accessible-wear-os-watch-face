@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Sýna sekúndur</string>
+    <string name="cfg_ring" formatted="false">Sýna sekúnduhring</string>
+    <string name="cfg_sparkle" formatted="false">Neisti (hreyfður)</string>
+    <string name="sr_date" formatted="false">%s %s %s, vika %s</string>
+    <string name="sr_battery" formatted="false">rafhlaða %s prósent%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, opnar vekjara</string>
+    <string name="sr_tap_seconds" formatted="false">Sekúndur, opnar tímamæli</string>
+    <string name="sr_steps" formatted="false">%s skref af %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">púls %s slög á mínútu, ýttu til að mæla</string>
+    <string name="sr_tap_weather" formatted="false">%s gráður, %s, opnar veður</string>
+    <string name="sr_tap_weather_missing" formatted="false">veður ekki tiltækt, opnar veður</string>
+</resources>

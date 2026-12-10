@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">显示秒</string>
+    <string name="cfg_ring" formatted="false">显示秒环</string>
+    <string name="cfg_sparkle" formatted="false">闪光（动画）</string>
+    <string name="sr_date" formatted="false">%s%s日 %s，第%s周</string>
+    <string name="sr_battery" formatted="false">电量百分之%s%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s，打开闹钟</string>
+    <string name="sr_tap_seconds" formatted="false">秒，打开计时器</string>
+    <string name="sr_steps" formatted="false">%s步，目标%s步%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">心率每分钟%s次，点按即可测量</string>
+    <string name="sr_tap_weather" formatted="false">%s度，%s，打开天气</string>
+    <string name="sr_tap_weather_missing" formatted="false">无天气信息，打开天气</string>
+</resources>

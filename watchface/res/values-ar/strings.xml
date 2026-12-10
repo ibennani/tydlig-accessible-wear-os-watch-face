@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">إظهار الثواني</string>
+    <string name="cfg_ring" formatted="false">إظهار حلقة الثواني</string>
+    <string name="cfg_sparkle" formatted="false">بريق (متحرك)</string>
+    <string name="sr_date" formatted="false">%s %s %s، الأسبوع %s</string>
+    <string name="sr_battery" formatted="false">البطارية %s بالمئة%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s، يفتح المنبّه</string>
+    <string name="sr_tap_seconds" formatted="false">الثواني، يفتح المؤقّت</string>
+    <string name="sr_steps" formatted="false">%s خطوة من %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">نبض القلب %s نبضة في الدقيقة، انقر للقياس</string>
+    <string name="sr_tap_weather" formatted="false">%s درجة، %s، يفتح الطقس</string>
+    <string name="sr_tap_weather_missing" formatted="false">الطقس غير متوفر، يفتح الطقس</string>
+</resources>

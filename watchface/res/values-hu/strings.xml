@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Másodpercek megjelenítése</string>
+    <string name="cfg_ring" formatted="false">Másodpercgyűrű megjelenítése</string>
+    <string name="cfg_sparkle" formatted="false">Szikra (animált)</string>
+    <string name="sr_date" formatted="false">%s %s., %s, %s. hét</string>
+    <string name="sr_battery" formatted="false">akkumulátor %s százalék%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, megnyitja az ébresztőt</string>
+    <string name="sr_tap_seconds" formatted="false">Másodpercek, megnyitja az időzítőt</string>
+    <string name="sr_steps" formatted="false">%s lépés a %s-ből%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">pulzus %s ütés percenként, koppintson a méréshez</string>
+    <string name="sr_tap_weather" formatted="false">%s fok, %s, megnyitja az időjárást</string>
+    <string name="sr_tap_weather_missing" formatted="false">nincs időjárásadat, megnyitja az időjárást</string>
+</resources>

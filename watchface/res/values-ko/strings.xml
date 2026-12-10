@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">초 표시</string>
+    <string name="cfg_ring" formatted="false">초 링 표시</string>
+    <string name="cfg_sparkle" formatted="false">반짝임(애니메이션)</string>
+    <string name="sr_date" formatted="false">%s %s일 %s, %s주차</string>
+    <string name="sr_battery" formatted="false">배터리 %s퍼센트%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, 알람 열기</string>
+    <string name="sr_tap_seconds" formatted="false">초, 타이머 열기</string>
+    <string name="sr_steps" formatted="false">%s걸음, 목표 %s걸음%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">심박수 분당 %s회, 탭하여 측정</string>
+    <string name="sr_tap_weather" formatted="false">%s도, %s, 날씨 열기</string>
+    <string name="sr_tap_weather_missing" formatted="false">날씨 정보 없음, 날씨 열기</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Прикажи секунди</string>
+    <string name="cfg_ring" formatted="false">Прикажи прстен на секунди</string>
+    <string name="cfg_sparkle" formatted="false">Искра (анимирана)</string>
+    <string name="sr_date" formatted="false">%s %s %s, недела %s</string>
+    <string name="sr_battery" formatted="false">батерија %s проценти%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, го отвора алармот</string>
+    <string name="sr_tap_seconds" formatted="false">Секунди, го отвора тајмерот</string>
+    <string name="sr_steps" formatted="false">%s чекори од %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">пулс %s отчукувања во минута, допрете за мерење</string>
+    <string name="sr_tap_weather" formatted="false">%s степени, %s, го отвора времето</string>
+    <string name="sr_tap_weather_missing" formatted="false">времето не е достапно, го отвора времето</string>
+</resources>

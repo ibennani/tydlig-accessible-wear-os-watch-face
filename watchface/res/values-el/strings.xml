@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Εμφάνιση δευτερολέπτων</string>
+    <string name="cfg_ring" formatted="false">Εμφάνιση δακτυλίου δευτερολέπτων</string>
+    <string name="cfg_sparkle" formatted="false">Λάμψη (κινούμενη)</string>
+    <string name="sr_date" formatted="false">%s %s %s, εβδομάδα %s</string>
+    <string name="sr_battery" formatted="false">μπαταρία %s τοις εκατό%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, ανοίγει το ξυπνητήρι</string>
+    <string name="sr_tap_seconds" formatted="false">Δευτερόλεπτα, ανοίγει το χρονόμετρο</string>
+    <string name="sr_steps" formatted="false">%s βήματα από %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">παλμοί %s ανά λεπτό, πατήστε για μέτρηση</string>
+    <string name="sr_tap_weather" formatted="false">%s βαθμοί, %s, ανοίγει τον καιρό</string>
+    <string name="sr_tap_weather_missing" formatted="false">ο καιρός δεν είναι διαθέσιμος, ανοίγει τον καιρό</string>
+</resources>

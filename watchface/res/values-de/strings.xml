@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Sekunden anzeigen</string>
+    <string name="cfg_ring" formatted="false">Sekundenring anzeigen</string>
+    <string name="cfg_sparkle" formatted="false">Funkeln (animiert)</string>
+    <string name="sr_date" formatted="false">%s %s %s, Woche %s</string>
+    <string name="sr_battery" formatted="false">Akku %s Prozent%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, öffnet Wecker</string>
+    <string name="sr_tap_seconds" formatted="false">Sekunden, öffnet Timer</string>
+    <string name="sr_steps" formatted="false">%s Schritte von %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">Puls %s Schläge pro Minute, zum Messen tippen</string>
+    <string name="sr_tap_weather" formatted="false">%s Grad, %s, öffnet Wetter</string>
+    <string name="sr_tap_weather_missing" formatted="false">Wetter nicht verfügbar, öffnet Wetter</string>
+</resources>

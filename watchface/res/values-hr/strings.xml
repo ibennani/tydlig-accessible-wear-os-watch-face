@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Prikaži sekunde</string>
+    <string name="cfg_ring" formatted="false">Prikaži prsten sekundi</string>
+    <string name="cfg_sparkle" formatted="false">Iskra (animirana)</string>
+    <string name="sr_date" formatted="false">%s %s %s, tjedan %s</string>
+    <string name="sr_battery" formatted="false">baterija %s posto%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, otvara alarm</string>
+    <string name="sr_tap_seconds" formatted="false">Sekunde, otvara mjerač vremena</string>
+    <string name="sr_steps" formatted="false">%s koraka od %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">puls %s otkucaja u minuti, dodirnite za mjerenje</string>
+    <string name="sr_tap_weather" formatted="false">%s stupnjeva, %s, otvara vrijeme</string>
+    <string name="sr_tap_weather_missing" formatted="false">vrijeme nije dostupno, otvara vrijeme</string>
+</resources>

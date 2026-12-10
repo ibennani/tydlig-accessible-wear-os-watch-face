@@ -8,7 +8,7 @@
     <string name="sr_battery" formatted="false">batteri %s procent%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, öppnar alarm</string>
     <string name="sr_tap_seconds" formatted="false">Sekunder, öppnar timer</string>
-    <string name="sr_tap_steps" formatted="false">%s steg av %s%s, öppnar stegvyn</string>
+    <string name="sr_steps" formatted="false">%s steg av %s%s</string>
     <string name="sr_tap_heart_rate" formatted="false">puls %s slag per minut, tryck för att mäta</string>
     <string name="sr_tap_weather" formatted="false">%s grader, %s, öppnar väder</string>
     <string name="sr_tap_weather_missing" formatted="false">väder saknas, öppnar väder</string>

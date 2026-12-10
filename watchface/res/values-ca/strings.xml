@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Mostra els segons</string>
+    <string name="cfg_ring" formatted="false">Mostra l\'anell dels segons</string>
+    <string name="cfg_sparkle" formatted="false">Espurna (animada)</string>
+    <string name="sr_date" formatted="false">%s %s %s, setmana %s</string>
+    <string name="sr_battery" formatted="false">bateria %s per cent%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, obre les alarmes</string>
+    <string name="sr_tap_seconds" formatted="false">Segons, obre el temporitzador</string>
+    <string name="sr_steps" formatted="false">%s passos de %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">pulsacions %s per minut, toca per mesurar</string>
+    <string name="sr_tap_weather" formatted="false">%s graus, %s, obre el temps</string>
+    <string name="sr_tap_weather_missing" formatted="false">temps no disponible, obre el temps</string>
+</resources>

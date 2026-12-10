@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Zobraziť sekundy</string>
+    <string name="cfg_ring" formatted="false">Zobraziť prstenec sekúnd</string>
+    <string name="cfg_sparkle" formatted="false">Iskra (animovaná)</string>
+    <string name="sr_date" formatted="false">%s %s %s, týždeň %s</string>
+    <string name="sr_battery" formatted="false">batéria %s percent%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, otvorí budík</string>
+    <string name="sr_tap_seconds" formatted="false">Sekundy, otvorí časovač</string>
+    <string name="sr_steps" formatted="false">%s krokov z %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">tep %s úderov za minútu, ťuknutím zmeriate</string>
+    <string name="sr_tap_weather" formatted="false">%s stupňov, %s, otvorí počasie</string>
+    <string name="sr_tap_weather_missing" formatted="false">počasie nie je k dispozícii, otvorí počasie</string>
+</resources>

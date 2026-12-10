@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Vis sekunder</string>
+    <string name="cfg_ring" formatted="false">Vis sekundring</string>
+    <string name="cfg_sparkle" formatted="false">Gnist (animeret)</string>
+    <string name="sr_date" formatted="false">%s %s %s, uge %s</string>
+    <string name="sr_battery" formatted="false">batteri %s procent%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, åbner alarm</string>
+    <string name="sr_tap_seconds" formatted="false">Sekunder, åbner timer</string>
+    <string name="sr_steps" formatted="false">%s skridt af %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">puls %s slag i minuttet, tryk for at måle</string>
+    <string name="sr_tap_weather" formatted="false">%s grader, %s, åbner vejr</string>
+    <string name="sr_tap_weather_missing" formatted="false">vejr ikke tilgængeligt, åbner vejr</string>
+</resources>

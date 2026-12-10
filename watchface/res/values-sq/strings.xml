@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Shfaq sekondat</string>
+    <string name="cfg_ring" formatted="false">Shfaq unazën e sekondave</string>
+    <string name="cfg_sparkle" formatted="false">Shkëndijë (e animuar)</string>
+    <string name="sr_date" formatted="false">%s %s %s, java %s</string>
+    <string name="sr_battery" formatted="false">bateria %s për qind%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, hap alarmin</string>
+    <string name="sr_tap_seconds" formatted="false">Sekondat, hap kohëmatësin</string>
+    <string name="sr_steps" formatted="false">%s hapa nga %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">pulsi %s rrahje në minutë, prek për të matur</string>
+    <string name="sr_tap_weather" formatted="false">%s gradë, %s, hap motin</string>
+    <string name="sr_tap_weather_missing" formatted="false">moti nuk është i disponueshëm, hap motin</string>
+</resources>

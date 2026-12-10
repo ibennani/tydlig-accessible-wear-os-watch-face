@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Rodyti sekundes</string>
+    <string name="cfg_ring" formatted="false">Rodyti sekundžių žiedą</string>
+    <string name="cfg_sparkle" formatted="false">Kibirkštis (animuota)</string>
+    <string name="sr_date" formatted="false">%s, %s %s d., savaitė %s</string>
+    <string name="sr_battery" formatted="false">baterija %s procentų%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, atidaro žadintuvą</string>
+    <string name="sr_tap_seconds" formatted="false">Sekundės, atidaro laikmatį</string>
+    <string name="sr_steps" formatted="false">%s žingsnių iš %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">pulsas %s dūžių per minutę, palieskite, kad išmatuotumėte</string>
+    <string name="sr_tap_weather" formatted="false">%s laipsnių, %s, atidaro orus</string>
+    <string name="sr_tap_weather_missing" formatted="false">orų duomenų nėra, atidaro orus</string>
+</resources>
