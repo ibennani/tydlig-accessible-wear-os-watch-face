@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">सेकंड दिखाएं</string>
+    <string name="cfg_sparkle" formatted="false">चमक (एनिमेटेड)</string>
+    <string name="cfg_date" formatted="false">तारीख दिखाएं</string>
+    <string name="cfg_week" formatted="false">सप्ताह संख्या दिखाएं</string>
+    <string name="cfg_steps" formatted="false">कदम दिखाएं</string>
+    <string name="cfg_battery" formatted="false">बैटरी दिखाएं</string>
+    <string name="cfg_heart" formatted="false">हृदय गति दिखाएं</string>
+    <string name="cfg_weather" formatted="false">मौसम दिखाएं</string>
+    <string name="cfg_24h" formatted="false">24-घंटे की घड़ी</string>
+    <string name="cfg_color" formatted="false">रंग</string>
+    <string name="col_sun" formatted="false">सूरज के साथ बदले</string>
+    <string name="col_white" formatted="false">सफ़ेद</string>
+    <string name="col_yellow" formatted="false">पीला</string>
+    <string name="col_cyan" formatted="false">फ़िरोज़ी</string>
+    <string name="col_green" formatted="false">हरा</string>
+    <string name="col_pink" formatted="false">गुलाबी</string>
+    <string name="col_orange" formatted="false">नारंगी</string>
+    <string name="cfg_aod" formatted="false">ऑलवेज़-ऑन चमक</string>
+    <string name="aod_normal" formatted="false">सामान्य</string>
+    <string name="aod_dim" formatted="false">धीमी (बैटरी बचाती है)</string>
+    <string name="aod_bright" formatted="false">तेज़</string>
+    <string name="cfg_ring" formatted="false">सेकंड रिंग</string>
+    <string name="ring_smooth" formatted="false">सहज</string>
+    <string name="ring_tick" formatted="false">टिक-टिक (बैटरी बचाती है)</string>
+    <string name="ring_off" formatted="false">बंद</string>
+    <string name="sr_week" formatted="false">सप्ताह %s</string>
+    <string name="sr_date" formatted="false">%s %s %s, सप्ताह %s</string>
+    <string name="sr_battery" formatted="false">बैटरी %s प्रतिशत%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, अलार्म खोलता है</string>
+    <string name="sr_tap_seconds" formatted="false">सेकंड, टाइमर खोलता है</string>
+    <string name="sr_steps" formatted="false">%s कदम, लक्ष्य %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">हृदय गति %s धड़कन प्रति मिनट, मापने के लिए टैप करें</string>
+    <string name="sr_tap_weather" formatted="false">%s डिग्री, %s, मौसम खोलता है</string>
+    <string name="sr_tap_weather_missing" formatted="false">मौसम उपलब्ध नहीं, मौसम खोलता है</string>
+</resources>

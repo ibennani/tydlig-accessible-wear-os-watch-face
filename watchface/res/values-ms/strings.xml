@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Tunjukkan saat</string>
+    <string name="cfg_sparkle" formatted="false">Kilauan (animasi)</string>
+    <string name="cfg_date" formatted="false">Tunjukkan tarikh</string>
+    <string name="cfg_week" formatted="false">Tunjukkan nombor minggu</string>
+    <string name="cfg_steps" formatted="false">Tunjukkan langkah</string>
+    <string name="cfg_battery" formatted="false">Tunjukkan bateri</string>
+    <string name="cfg_heart" formatted="false">Tunjukkan kadar jantung</string>
+    <string name="cfg_weather" formatted="false">Tunjukkan cuaca</string>
+    <string name="cfg_24h" formatted="false">Jam 24 jam</string>
+    <string name="cfg_color" formatted="false">Warna</string>
+    <string name="col_sun" formatted="false">Mengikut matahari</string>
+    <string name="col_white" formatted="false">Putih</string>
+    <string name="col_yellow" formatted="false">Kuning</string>
+    <string name="col_cyan" formatted="false">Firus</string>
+    <string name="col_green" formatted="false">Hijau</string>
+    <string name="col_pink" formatted="false">Merah jambu</string>
+    <string name="col_orange" formatted="false">Oren</string>
+    <string name="cfg_aod" formatted="false">Kecerahan paparan sentiasa hidup</string>
+    <string name="aod_normal" formatted="false">Biasa</string>
+    <string name="aod_dim" formatted="false">Malap (jimat bateri)</string>
+    <string name="aod_bright" formatted="false">Terang</string>
+    <string name="cfg_ring" formatted="false">Gelang saat</string>
+    <string name="ring_smooth" formatted="false">Lancar</string>
+    <string name="ring_tick" formatted="false">Berdetik (jimat bateri)</string>
+    <string name="ring_off" formatted="false">Mati</string>
+    <string name="sr_week" formatted="false">Minggu %s</string>
+    <string name="sr_date" formatted="false">%s %s %s, minggu %s</string>
+    <string name="sr_battery" formatted="false">bateri %s peratus%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, buka penggera</string>
+    <string name="sr_tap_seconds" formatted="false">Saat, buka pemasa</string>
+    <string name="sr_steps" formatted="false">%s langkah daripada %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">kadar jantung %s denyutan seminit, ketik untuk mengukur</string>
+    <string name="sr_tap_weather" formatted="false">%s darjah, %s, buka cuaca</string>
+    <string name="sr_tap_weather_missing" formatted="false">cuaca tidak tersedia, buka cuaca</string>
+</resources>

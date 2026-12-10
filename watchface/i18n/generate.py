@@ -24,7 +24,8 @@ from strings_cfg import CFG_FIELDS, C
 from PIL import ImageFont
 
 # Android resource qualifier per language. "en" is the default (no qualifier).
-QUAL = {"en": "", "zh": "b+zh+Hans"}
+QUAL = {"en": "", "zh": "b+zh+Hans", "zh-Hant": "b+zh+Hant", "pt-BR": "pt-rBR",
+        "id": "in", "he": "iw"}  # Android resource folders use the old codes in/iw
 
 # Box width each text may use, and its design font size (from the English layout).
 # Date and week: the 300 px box, minus a small margin.
@@ -68,6 +69,26 @@ ARABIC = {
 }
 ARABIC_RUN = re.compile(r"[\u0610-\u06FF]+(?: [\u0610-\u06FF]+)*")  # letters; the Arabic comma is handled below
 
+# Thai, Hebrew and Devanagari word widths at 100 px in Noto Sans Thai / Hebrew /
+# Devanagari (the Wear OS fallback fonts for those scripts), (bold, regular),
+# measured with Pillow. Other text in these scripts counts 0.9 em per character.
+OTHER = {
+    "อา": (103, 98), "จ": (56, 53), "อ": (59, 57), "พ": (73, 70), "พฤ": (135, 130), "ศ": (66, 63), "ส": (60, 57),
+    "ม": (65, 61), "ค": (65, 61), "ก": (62, 60), "มี": (65, 61), "เม": (99, 91), "ย": (62, 59), "มิ": (65, 61),
+    "ต": (65, 64), "ธ": (56, 54), "สัปดาห์": (293, 279), "ก้าววันนี้": (338, 322), "แบตเตอรี่": (402, 378), "ชีพจร": (240, 226),
+    "יום א׳": (253, 236), "יום ב׳": (245, 230), "יום ג׳": (227, 210), "יום ד׳": (243, 227), "יום ה׳": (251, 235),
+    "יום ו׳": (219, 203), "שבת": (208, 196), "בינו׳": (189, 173), "בפבר׳": (255, 240), "במרץ": (243, 228),
+    "באפר׳": (264, 249), "במאי": (228, 214), "ביוני": (198, 183), "ביולי": (215, 198), "באוג׳": (224, 206),
+    "בספט׳": (276, 259), "באוק׳": (248, 232), "בנוב׳": (214, 200), "בדצמ׳": (268, 250),
+    "שבוע": (232, 217), "צעדים היום": (509, 481), "סוללה": (279, 262), "דופק": (217, 205),
+    "रवि": (134, 122), "सोम": (168, 153), "मंगल": (201, 184), "बुध": (131, 119), "गुरु": (126, 116), "शुक्र": (159, 145),
+    "शनि": (167, 149), "जन॰": (185, 172), "फ़र॰": (172, 161), "मार्च": (164, 149), "अप्रैल": (220, 201), "मई": (117, 109),
+    "जून": (140, 130), "जुल॰": (197, 185), "अग॰": (192, 175), "सित॰": (210, 193), "अक्तू॰": (250, 230), "नव॰": (167, 154),
+    "दिस॰": (204, 189), "सप्ताह": (255, 234), "आज के कदम": (533, 495), "बैटरी": (189, 174), "हृदय गति": (357, 331),
+}
+_OC = "[\u0E00-\u0E7F\u0590-\u05FF\u0900-\u097F]"
+OTHER_RUN = re.compile(_OC + "+(?: " + _OC + "+)*")
+
 def width(text, fname, size):
     """Width in px. Roboto covers Latin, Greek and Cyrillic; CJK and Hangul count
     as one em per character; Arabic uses the measured table above."""
@@ -86,13 +107,16 @@ def width(text, fname, size):
         if out:
             w += font(fname, size).getlength(out)
     pos = 0
-    for m in ARABIC_RUN.finditer(text):
+    runs = sorted(list(ARABIC_RUN.finditer(text)) + list(OTHER_RUN.finditer(text)), key=lambda m: m.start())
+    for m in runs:
         latin(text[pos:m.start()])
         run = m.group(0)
         if run in ARABIC:
             w += ARABIC[run][0 if bold else 1] * size / 100.0
+        elif run in OTHER:
+            w += OTHER[run][0 if bold else 1] * size / 100.0
         else:
-            w += 0.85 * size * len(run)
+            w += (0.85 if ARABIC_RUN.fullmatch(run) else 0.9) * size * len(run)
         pos = m.end()
     latin(text[pos:])
     return w
@@ -155,6 +179,7 @@ SR_DATE_ORDER = {
     "ja": ["[MONTH_F]", "[DAY]", "[DAY_OF_WEEK_F]", "[WEEK_IN_YEAR]"],
     "ko": ["[MONTH_F]", "[DAY]", "[DAY_OF_WEEK_F]", "[WEEK_IN_YEAR]"],
     "zh": ["[MONTH_F]", "[DAY]", "[DAY_OF_WEEK_F]", "[WEEK_IN_YEAR]"],
+    "zh-Hant": ["[MONTH_F]", "[DAY]", "[DAY_OF_WEEK_F]", "[WEEK_IN_YEAR]"],
     "lt": ["[DAY_OF_WEEK_F]", "[MONTH_F]", "[DAY]", "[WEEK_IN_YEAR]"],
     "tr": ["[DAY]", "[MONTH_F]", "[DAY_OF_WEEK_F]", "[WEEK_IN_YEAR]"],
 }

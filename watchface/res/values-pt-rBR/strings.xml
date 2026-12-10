@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Mostrar segundos</string>
+    <string name="cfg_sparkle" formatted="false">Brilho (animado)</string>
+    <string name="cfg_date" formatted="false">Mostrar data</string>
+    <string name="cfg_week" formatted="false">Mostrar número da semana</string>
+    <string name="cfg_steps" formatted="false">Mostrar passos</string>
+    <string name="cfg_battery" formatted="false">Mostrar bateria</string>
+    <string name="cfg_heart" formatted="false">Mostrar batimentos</string>
+    <string name="cfg_weather" formatted="false">Mostrar clima</string>
+    <string name="cfg_24h" formatted="false">Relógio de 24 horas</string>
+    <string name="cfg_color" formatted="false">Cor</string>
+    <string name="col_sun" formatted="false">Segue o sol</string>
+    <string name="col_white" formatted="false">Branco</string>
+    <string name="col_yellow" formatted="false">Amarelo</string>
+    <string name="col_cyan" formatted="false">Turquesa</string>
+    <string name="col_green" formatted="false">Verde</string>
+    <string name="col_pink" formatted="false">Rosa</string>
+    <string name="col_orange" formatted="false">Laranja</string>
+    <string name="cfg_aod" formatted="false">Brilho da tela sempre ativa</string>
+    <string name="aod_normal" formatted="false">Normal</string>
+    <string name="aod_dim" formatted="false">Escurecido (economiza bateria)</string>
+    <string name="aod_bright" formatted="false">Claro</string>
+    <string name="cfg_ring" formatted="false">Anel dos segundos</string>
+    <string name="ring_smooth" formatted="false">Suave</string>
+    <string name="ring_tick" formatted="false">Aos saltos (economiza bateria)</string>
+    <string name="ring_off" formatted="false">Desligado</string>
+    <string name="sr_week" formatted="false">Semana %s</string>
+    <string name="sr_date" formatted="false">%s %s %s, semana %s</string>
+    <string name="sr_battery" formatted="false">bateria %s por cento%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, abre o alarme</string>
+    <string name="sr_tap_seconds" formatted="false">Segundos, abre o timer</string>
+    <string name="sr_steps" formatted="false">%s passos de %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">frequência cardíaca %s batimentos por minuto, toque para medir</string>
+    <string name="sr_tap_weather" formatted="false">%s graus, %s, abre o clima</string>
+    <string name="sr_tap_weather_missing" formatted="false">clima indisponível, abre o clima</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">Tydlig</string>
+    <string name="cfg_seconds" formatted="false">Hiện giây</string>
+    <string name="cfg_sparkle" formatted="false">Lấp lánh (hoạt ảnh)</string>
+    <string name="cfg_date" formatted="false">Hiện ngày</string>
+    <string name="cfg_week" formatted="false">Hiện số tuần</string>
+    <string name="cfg_steps" formatted="false">Hiện số bước</string>
+    <string name="cfg_battery" formatted="false">Hiện pin</string>
+    <string name="cfg_heart" formatted="false">Hiện nhịp tim</string>
+    <string name="cfg_weather" formatted="false">Hiện thời tiết</string>
+    <string name="cfg_24h" formatted="false">Đồng hồ 24 giờ</string>
+    <string name="cfg_color" formatted="false">Màu</string>
+    <string name="col_sun" formatted="false">Theo mặt trời</string>
+    <string name="col_white" formatted="false">Trắng</string>
+    <string name="col_yellow" formatted="false">Vàng</string>
+    <string name="col_cyan" formatted="false">Xanh ngọc</string>
+    <string name="col_green" formatted="false">Xanh lá</string>
+    <string name="col_pink" formatted="false">Hồng</string>
+    <string name="col_orange" formatted="false">Cam</string>
+    <string name="cfg_aod" formatted="false">Độ sáng màn hình luôn bật</string>
+    <string name="aod_normal" formatted="false">Bình thường</string>
+    <string name="aod_dim" formatted="false">Tối hơn (tiết kiệm pin)</string>
+    <string name="aod_bright" formatted="false">Sáng</string>
+    <string name="cfg_ring" formatted="false">Vòng giây</string>
+    <string name="ring_smooth" formatted="false">Mượt</string>
+    <string name="ring_tick" formatted="false">Nhảy từng giây (tiết kiệm pin)</string>
+    <string name="ring_off" formatted="false">Tắt</string>
+    <string name="sr_week" formatted="false">Tuần %s</string>
+    <string name="sr_date" formatted="false">%s %s %s, tuần %s</string>
+    <string name="sr_battery" formatted="false">pin %s phần trăm%s</string>
+    <string name="sr_tap_time" formatted="false">%s:%s, mở báo thức</string>
+    <string name="sr_tap_seconds" formatted="false">Giây, mở hẹn giờ</string>
+    <string name="sr_steps" formatted="false">%s bước trên %s%s</string>
+    <string name="sr_tap_heart_rate" formatted="false">nhịp tim %s nhịp mỗi phút, nhấn để đo</string>
+    <string name="sr_tap_weather" formatted="false">%s độ, %s, mở thời tiết</string>
+    <string name="sr_tap_weather_missing" formatted="false">không có dữ liệu thời tiết, mở thời tiết</string>
+</resources>

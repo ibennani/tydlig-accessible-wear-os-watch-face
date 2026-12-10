@@ -295,5 +295,62 @@ L["zh"] = ["第%s周", "今日步数", "电量", "心率", "，已达成目标",
  "%s步，目标%s步%s", "心率每分钟%s次，点按即可测量", "%s度，%s，打开天气",
  "无天气信息，打开天气"]
 
+# Added in 1.0.9.
+L["zh-Hant"] = ["第%s週", "今日步數", "電量", "心率", "，已達成目標", "，電量低",
+ "晴", "晴朗", "晴時多雲", "多雲", "雨", "雪", "雨夾雪", "雷雨", "霧", "天氣不明",
+ "顯示秒數", "顯示秒環", "閃光（動畫）",
+ "%s%s日 %s，第%s週", "電量百分之%s%s", "%s:%s，開啟鬧鐘", "秒數，開啟計時器",
+ "%s步，目標%s步%s", "心率每分鐘%s下，輕觸即可測量", "%s度，%s，開啟天氣",
+ "無天氣資訊，開啟天氣"]
+
+L["pt-BR"] = ["Semana %s", "passos hoje", "bateria", "batimentos", ", meta atingida", ", baixa",
+ "sol", "céu limpo", "parcialmente nublado", "nublado", "chuva", "neve", "chuva com neve", "trovoada", "neblina", "tempo desconhecido",
+ "Mostrar segundos", "Mostrar anel dos segundos", "Brilho (animado)",
+ "%s %s %s, semana %s", "bateria %s por cento%s", "%s:%s, abre o alarme", "Segundos, abre o timer",
+ "%s passos de %s%s", "frequência cardíaca %s batimentos por minuto, toque para medir", "%s graus, %s, abre o clima",
+ "clima indisponível, abre o clima"]
+
+L["hi"] = ["सप्ताह %s", "आज के कदम", "बैटरी", "हृदय गति", ", लक्ष्य पूरा", ", कम",
+ "धूप", "साफ़", "आंशिक बादल", "बादल", "बारिश", "बर्फ़", "ओले और बारिश", "आंधी-तूफ़ान", "कोहरा", "मौसम अज्ञात",
+ "सेकंड दिखाएं", "सेकंड रिंग दिखाएं", "चमक (एनिमेटेड)",
+ "%s %s %s, सप्ताह %s", "बैटरी %s प्रतिशत%s", "%s:%s, अलार्म खोलता है", "सेकंड, टाइमर खोलता है",
+ "%s कदम, लक्ष्य %s%s", "हृदय गति %s धड़कन प्रति मिनट, मापने के लिए टैप करें", "%s डिग्री, %s, मौसम खोलता है",
+ "मौसम उपलब्ध नहीं, मौसम खोलता है"]
+
+L["id"] = ["Minggu %s", "langkah hari ini", "baterai", "denyut", ", target tercapai", ", lemah",
+ "cerah", "cerah", "cerah berawan", "berawan", "hujan", "salju", "hujan es", "badai petir", "kabut", "cuaca tidak diketahui",
+ "Tampilkan detik", "Tampilkan cincin detik", "Kilau (animasi)",
+ "%s %s %s, minggu %s", "baterai %s persen%s", "%s:%s, membuka alarm", "Detik, membuka timer",
+ "%s langkah dari %s%s", "detak jantung %s per menit, ketuk untuk mengukur", "%s derajat, %s, membuka cuaca",
+ "cuaca tidak tersedia, membuka cuaca"]
+
+L["th"] = ["สัปดาห์ %s", "ก้าววันนี้", "แบตเตอรี่", "ชีพจร", ", ถึงเป้าหมายแล้ว", ", ต่ำ",
+ "แดดจัด", "ท้องฟ้าแจ่มใส", "มีเมฆบางส่วน", "มีเมฆมาก", "ฝน", "หิมะ", "ฝนปนหิมะ", "พายุฝนฟ้าคะนอง", "หมอก", "ไม่ทราบสภาพอากาศ",
+ "แสดงวินาที", "แสดงวงแหวนวินาที", "ประกาย (เคลื่อนไหว)",
+ "%s %s %s, สัปดาห์ %s", "แบตเตอรี่ %s เปอร์เซ็นต์%s", "%s:%s, เปิดนาฬิกาปลุก", "วินาที, เปิดตัวจับเวลา",
+ "%s ก้าว จาก %s%s", "ชีพจร %s ครั้งต่อนาที, แตะเพื่อวัด", "%s องศา, %s, เปิดสภาพอากาศ",
+ "ไม่มีข้อมูลสภาพอากาศ, เปิดสภาพอากาศ"]
+
+L["vi"] = ["Tuần %s", "bước hôm nay", "pin", "nhịp tim", ", đã đạt mục tiêu", ", yếu",
+ "nắng", "quang đãng", "có mây rải rác", "nhiều mây", "mưa", "tuyết", "mưa tuyết", "dông", "sương mù", "thời tiết không rõ",
+ "Hiện giây", "Hiện vòng giây", "Lấp lánh (hoạt ảnh)",
+ "%s %s %s, tuần %s", "pin %s phần trăm%s", "%s:%s, mở báo thức", "Giây, mở hẹn giờ",
+ "%s bước trên %s%s", "nhịp tim %s nhịp mỗi phút, nhấn để đo", "%s độ, %s, mở thời tiết",
+ "không có dữ liệu thời tiết, mở thời tiết"]
+
+L["he"] = ["שבוע %s", "צעדים היום", "סוללה", "דופק", ", היעד הושג", ", נמוכה",
+ "שמש", "בהיר", "מעונן חלקית", "מעונן", "גשם", "שלג", "גשם ושלג", "סופת רעמים", "ערפל", "מזג אוויר לא ידוע",
+ "הצגת שניות", "הצגת טבעת שניות", "ניצוץ (מונפש)",
+ "%s %s %s, שבוע %s", "סוללה %s אחוז%s", "%s:%s, פותח שעון מעורר", "שניות, פותח טיימר",
+ "%s צעדים מתוך %s%s", "דופק %s פעימות לדקה, הקש למדידה", "%s מעלות, %s, פותח מזג אוויר",
+ "אין נתוני מזג אוויר, פותח מזג אוויר"]
+
+L["ms"] = ["Minggu %s", "langkah hari ini", "bateri", "nadi", ", sasaran dicapai", ", lemah",
+ "cerah", "cerah", "separa mendung", "mendung", "hujan", "salji", "hujan salji", "ribut petir", "kabus", "cuaca tidak diketahui",
+ "Tunjukkan saat", "Tunjukkan gelang saat", "Kilauan (animasi)",
+ "%s %s %s, minggu %s", "bateri %s peratus%s", "%s:%s, buka penggera", "Saat, buka pemasa",
+ "%s langkah daripada %s%s", "kadar jantung %s denyutan seminit, ketik untuk mengukur", "%s darjah, %s, buka cuaca",
+ "cuaca tidak tersedia, buka cuaca"]
+
 for k, v in L.items():
     assert len(v) == len(FIELDS), (k, len(v))

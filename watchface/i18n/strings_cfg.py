@@ -159,5 +159,39 @@ C["zh"] = ["显示日期", "显示周数", "显示步数", "显示电量", "显�
  "息屏显示亮度", "正常", "调暗（省电）", "调亮",
  "秒环", "平滑", "跳动（省电）", "关闭"]
 
+# Added later in 1.0.9.
+C["zh-Hant"] = ["顯示日期", "顯示週數", "顯示步數", "顯示電量", "顯示心率", "顯示天氣", "24 小時制",
+ "顏色", "跟隨太陽", "白色", "黃色", "青綠色", "綠色", "粉紅色", "橘色",
+ "螢幕常亮亮度", "正常", "調暗（省電）", "調亮",
+ "秒環", "平滑", "跳動（省電）", "關閉"]
+C["pt-BR"] = ["Mostrar data", "Mostrar número da semana", "Mostrar passos", "Mostrar bateria", "Mostrar batimentos", "Mostrar clima", "Relógio de 24 horas",
+ "Cor", "Segue o sol", "Branco", "Amarelo", "Turquesa", "Verde", "Rosa", "Laranja",
+ "Brilho da tela sempre ativa", "Normal", "Escurecido (economiza bateria)", "Claro",
+ "Anel dos segundos", "Suave", "Aos saltos (economiza bateria)", "Desligado"]
+C["hi"] = ["तारीख दिखाएं", "सप्ताह संख्या दिखाएं", "कदम दिखाएं", "बैटरी दिखाएं", "हृदय गति दिखाएं", "मौसम दिखाएं", "24-घंटे की घड़ी",
+ "रंग", "सूरज के साथ बदले", "सफ़ेद", "पीला", "फ़िरोज़ी", "हरा", "गुलाबी", "नारंगी",
+ "ऑलवेज़-ऑन चमक", "सामान्य", "धीमी (बैटरी बचाती है)", "तेज़",
+ "सेकंड रिंग", "सहज", "टिक-टिक (बैटरी बचाती है)", "बंद"]
+C["id"] = ["Tampilkan tanggal", "Tampilkan nomor minggu", "Tampilkan langkah", "Tampilkan baterai", "Tampilkan detak jantung", "Tampilkan cuaca", "Jam 24 jam",
+ "Warna", "Mengikuti matahari", "Putih", "Kuning", "Toska", "Hijau", "Merah muda", "Oranye",
+ "Kecerahan layar selalu aktif", "Normal", "Redup (hemat baterai)", "Terang",
+ "Cincin detik", "Halus", "Berdetak (hemat baterai)", "Mati"]
+C["th"] = ["แสดงวันที่", "แสดงเลขสัปดาห์", "แสดงก้าว", "แสดงแบตเตอรี่", "แสดงชีพจร", "แสดงสภาพอากาศ", "นาฬิกา 24 ชั่วโมง",
+ "สี", "ตามดวงอาทิตย์", "ขาว", "เหลือง", "ฟ้าอมเขียว", "เขียว", "ชมพู", "ส้ม",
+ "ความสว่างหน้าจอเปิดตลอด", "ปกติ", "หรี่ (ประหยัดแบตเตอรี่)", "สว่าง",
+ "วงแหวนวินาที", "ลื่นไหล", "เดินทีละวินาที (ประหยัดแบตเตอรี่)", "ปิด"]
+C["vi"] = ["Hiện ngày", "Hiện số tuần", "Hiện số bước", "Hiện pin", "Hiện nhịp tim", "Hiện thời tiết", "Đồng hồ 24 giờ",
+ "Màu", "Theo mặt trời", "Trắng", "Vàng", "Xanh ngọc", "Xanh lá", "Hồng", "Cam",
+ "Độ sáng màn hình luôn bật", "Bình thường", "Tối hơn (tiết kiệm pin)", "Sáng",
+ "Vòng giây", "Mượt", "Nhảy từng giây (tiết kiệm pin)", "Tắt"]
+C["he"] = ["הצגת תאריך", "הצגת מספר שבוע", "הצגת צעדים", "הצגת סוללה", "הצגת דופק", "הצגת מזג אוויר", "שעון 24 שעות",
+ "צבע", "עוקב אחרי השמש", "לבן", "צהוב", "טורקיז", "ירוק", "ורוד", "כתום",
+ "בהירות תצוגה תמידית", "רגילה", "מעומעמת (חוסך סוללה)", "בהירה",
+ "טבעת שניות", "רציפה", "מתקתקת (חוסך סוללה)", "כבויה"]
+C["ms"] = ["Tunjukkan tarikh", "Tunjukkan nombor minggu", "Tunjukkan langkah", "Tunjukkan bateri", "Tunjukkan kadar jantung", "Tunjukkan cuaca", "Jam 24 jam",
+ "Warna", "Mengikut matahari", "Putih", "Kuning", "Firus", "Hijau", "Merah jambu", "Oren",
+ "Kecerahan paparan sentiasa hidup", "Biasa", "Malap (jimat bateri)", "Terang",
+ "Gelang saat", "Lancar", "Berdetik (jimat bateri)", "Mati"]
+
 for k, v in C.items():
     assert len(v) == len(CFG_FIELDS), (k, len(v))

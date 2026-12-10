@@ -52,3 +52,13 @@ add("sr", "{w} {d}. {m}", "нед,пон,уто,сре,чет,пет,суб", "�
 add("tr", "{d} {m} {w}", "Paz,Pzt,Sal,Çar,Per,Cum,Cmt", "Oca,Şub,Mar,Nis,May,Haz,Tem,Ağu,Eyl,Eki,Kas,Ara")
 add("uk", "{w}, {d} {m}", "нд,пн,вт,ср,чт,пт,сб", "січ.,лют.,бер.,квіт.,трав.,черв.,лип.,серп.,вер.,жовт.,лист.,груд.")
 add("zh", "{m}{d}日{w}", "周日,周一,周二,周三,周四,周五,周六", "1月,2月,3月,4月,5月,6月,7月,8月,9月,10月,11月,12月")
+
+# Added in 1.0.9 (CLDR "MMMEd" for each locale).
+add("zh-Hant", "{m}{d}日 {w}", "週日,週一,週二,週三,週四,週五,週六", "1月,2月,3月,4月,5月,6月,7月,8月,9月,10月,11月,12月")
+add("pt-BR", "{w}, {d} de {m}", "dom.,seg.,ter.,qua.,qui.,sex.,sáb.", "jan.,fev.,mar.,abr.,mai.,jun.,jul.,ago.,set.,out.,nov.,dez.")
+add("hi", "{w}, {d} {m}", "रवि,सोम,मंगल,बुध,गुरु,शुक्र,शनि", "जन॰,फ़र॰,मार्च,अप्रैल,मई,जून,जुल॰,अग॰,सित॰,अक्तू॰,नव॰,दिस॰")
+add("id", "{w}, {d} {m}", "Min,Sen,Sel,Rab,Kam,Jum,Sab", "Jan,Feb,Mar,Apr,Mei,Jun,Jul,Agu,Sep,Okt,Nov,Des")
+add("th", "{w} {d} {m}", "อา.,จ.,อ.,พ.,พฤ.,ศ.,ส.", "ม.ค.,ก.พ.,มี.ค.,เม.ย.,พ.ค.,มิ.ย.,ก.ค.,ส.ค.,ก.ย.,ต.ค.,พ.ย.,ธ.ค.")
+add("vi", "{w}, {d} {m}", "CN,Th 2,Th 3,Th 4,Th 5,Th 6,Th 7", "thg 1,thg 2,thg 3,thg 4,thg 5,thg 6,thg 7,thg 8,thg 9,thg 10,thg 11,thg 12")
+add("he", "{w}, {d} ב{m}", "יום א׳,יום ב׳,יום ג׳,יום ד׳,יום ה׳,יום ו׳,שבת", "ינו׳,פבר׳,מרץ,אפר׳,מאי,יוני,יולי,אוג׳,ספט׳,אוק׳,נוב׳,דצמ׳")
+add("ms", "{w}, {d} {m}", "Ahd,Isn,Sel,Rab,Kha,Jum,Sab", "Jan,Feb,Mac,Apr,Mei,Jun,Jul,Ogo,Sep,Okt,Nov,Dis")
