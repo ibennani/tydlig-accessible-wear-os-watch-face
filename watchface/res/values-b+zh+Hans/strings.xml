@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">显示秒</string>
-    <string name="cfg_ring" formatted="false">显示秒环</string>
     <string name="cfg_sparkle" formatted="false">闪光（动画）</string>
+    <string name="cfg_date" formatted="false">显示日期</string>
+    <string name="cfg_week" formatted="false">显示周数</string>
+    <string name="cfg_steps" formatted="false">显示步数</string>
+    <string name="cfg_battery" formatted="false">显示电量</string>
+    <string name="cfg_heart" formatted="false">显示心率</string>
+    <string name="cfg_weather" formatted="false">显示天气</string>
+    <string name="cfg_24h" formatted="false">24 小时制</string>
+    <string name="cfg_color" formatted="false">颜色</string>
+    <string name="col_sun" formatted="false">跟随太阳</string>
+    <string name="col_white" formatted="false">白色</string>
+    <string name="col_yellow" formatted="false">黄色</string>
+    <string name="col_cyan" formatted="false">青绿色</string>
+    <string name="col_green" formatted="false">绿色</string>
+    <string name="col_pink" formatted="false">粉色</string>
+    <string name="col_orange" formatted="false">橙色</string>
+    <string name="cfg_aod" formatted="false">息屏显示亮度</string>
+    <string name="aod_normal" formatted="false">正常</string>
+    <string name="aod_dim" formatted="false">调暗（省电）</string>
+    <string name="aod_bright" formatted="false">调亮</string>
+    <string name="cfg_ring" formatted="false">秒环</string>
+    <string name="ring_smooth" formatted="false">平滑</string>
+    <string name="ring_tick" formatted="false">跳动（省电）</string>
+    <string name="ring_off" formatted="false">关闭</string>
+    <string name="sr_week" formatted="false">第%s周</string>
     <string name="sr_date" formatted="false">%s%s日 %s，第%s周</string>
     <string name="sr_battery" formatted="false">电量百分之%s%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s，打开闹钟</string>

@@ -44,7 +44,7 @@ watch over Wi-Fi, without Android Studio or Watch Face Studio.
 | **Weather** | Temperature and a multi-colored icon (sun, moon, partly cloudy, cloudy, rain, sleet, snow, thunder, fog) |
 | **3D look** | A raised outer rim, a groove for the seconds ring and a slightly sunken dial, lit from the upper left |
 | **Taps** | Hours/minutes open alarms, seconds open the timer, heart rate starts a measurement, weather opens the weather app |
-| **Settings** | Show or hide the seconds, the seconds ring and the sparkle (in the watch face editor) |
+| **Settings** | In the watch face editor: color (follows the sun, or a fixed white, yellow, turquoise, green, pink or orange); show or hide the seconds, the sparkle, the date, the week number, the steps, the battery, the heart rate and the weather; seconds ring smooth, ticking (saves battery) or off; 24- or 12-hour clock; always-on brightness normal, dimmed (saves battery) or bright. The defaults look exactly like the face did before these settings existed |
 | **Languages** | 38 languages, chosen automatically from the watch's language: Albanian, Arabic, Bosnian, Bulgarian, Catalan, Chinese (Simplified), Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Icelandic, Irish, Italian, Japanese, Korean, Latvian, Lithuanian, Macedonian, Maltese, Norwegian Bokmål, Polish, Portuguese, Romanian, Russian, Serbian, Slovak, Slovenian, Spanish, Swedish, Turkish and Ukrainian. The date follows each language's own format, and the week and date lines get a font size that fits the longest weekday and month in that language |
 
 The watch face is written directly in Google's

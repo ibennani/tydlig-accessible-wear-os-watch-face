@@ -11,6 +11,7 @@
 #  sun, clear, partly_cloudy, cloudy, rain, snow, sleet, thunderstorm, fog, unknown_weather
 #                  weather words read by TalkBack
 #  cfg_seconds, cfg_ring, cfg_sparkle
+#                  (cfg_ring and the other editor texts added in 1.0.9 come from strings_cfg.py)
 #                  names of the options in the watch face editor
 #  sr_date         TalkBack: weekday, day, month, week (generate.py may reorder for some languages)
 #  sr_battery      TalkBack: percent, suffix

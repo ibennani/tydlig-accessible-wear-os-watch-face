@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Показывать секунды</string>
-    <string name="cfg_ring" formatted="false">Показывать кольцо секунд</string>
     <string name="cfg_sparkle" formatted="false">Искра (анимация)</string>
+    <string name="cfg_date" formatted="false">Показывать дату</string>
+    <string name="cfg_week" formatted="false">Показывать номер недели</string>
+    <string name="cfg_steps" formatted="false">Показывать шаги</string>
+    <string name="cfg_battery" formatted="false">Показывать заряд</string>
+    <string name="cfg_heart" formatted="false">Показывать пульс</string>
+    <string name="cfg_weather" formatted="false">Показывать погоду</string>
+    <string name="cfg_24h" formatted="false">24-часовой формат</string>
+    <string name="cfg_color" formatted="false">Цвет</string>
+    <string name="col_sun" formatted="false">Следует за солнцем</string>
+    <string name="col_white" formatted="false">Белый</string>
+    <string name="col_yellow" formatted="false">Жёлтый</string>
+    <string name="col_cyan" formatted="false">Бирюзовый</string>
+    <string name="col_green" formatted="false">Зелёный</string>
+    <string name="col_pink" formatted="false">Розовый</string>
+    <string name="col_orange" formatted="false">Оранжевый</string>
+    <string name="cfg_aod" formatted="false">Яркость постоянного экрана</string>
+    <string name="aod_normal" formatted="false">Обычная</string>
+    <string name="aod_dim" formatted="false">Приглушённая (экономит заряд)</string>
+    <string name="aod_bright" formatted="false">Яркая</string>
+    <string name="cfg_ring" formatted="false">Кольцо секунд</string>
+    <string name="ring_smooth" formatted="false">Плавное</string>
+    <string name="ring_tick" formatted="false">Тикающее (экономит заряд)</string>
+    <string name="ring_off" formatted="false">Выкл.</string>
+    <string name="sr_week" formatted="false">Неделя %s</string>
     <string name="sr_date" formatted="false">%s %s %s, неделя %s</string>
     <string name="sr_battery" formatted="false">батарея %s процентов%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, открывает будильник</string>

@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Saniyeleri göster</string>
-    <string name="cfg_ring" formatted="false">Saniye halkasını göster</string>
     <string name="cfg_sparkle" formatted="false">Parıltı (animasyonlu)</string>
+    <string name="cfg_date" formatted="false">Tarihi göster</string>
+    <string name="cfg_week" formatted="false">Hafta numarasını göster</string>
+    <string name="cfg_steps" formatted="false">Adımları göster</string>
+    <string name="cfg_battery" formatted="false">Pili göster</string>
+    <string name="cfg_heart" formatted="false">Nabzı göster</string>
+    <string name="cfg_weather" formatted="false">Hava durumunu göster</string>
+    <string name="cfg_24h" formatted="false">24 saat biçimi</string>
+    <string name="cfg_color" formatted="false">Renk</string>
+    <string name="col_sun" formatted="false">Güneşi izler</string>
+    <string name="col_white" formatted="false">Beyaz</string>
+    <string name="col_yellow" formatted="false">Sarı</string>
+    <string name="col_cyan" formatted="false">Turkuaz</string>
+    <string name="col_green" formatted="false">Yeşil</string>
+    <string name="col_pink" formatted="false">Pembe</string>
+    <string name="col_orange" formatted="false">Turuncu</string>
+    <string name="cfg_aod" formatted="false">Her zaman açık ekran parlaklığı</string>
+    <string name="aod_normal" formatted="false">Normal</string>
+    <string name="aod_dim" formatted="false">Kısık (pil tasarrufu)</string>
+    <string name="aod_bright" formatted="false">Parlak</string>
+    <string name="cfg_ring" formatted="false">Saniye halkası</string>
+    <string name="ring_smooth" formatted="false">Akıcı</string>
+    <string name="ring_tick" formatted="false">Tik tak (pil tasarrufu)</string>
+    <string name="ring_off" formatted="false">Kapalı</string>
+    <string name="sr_week" formatted="false">Hafta %s</string>
     <string name="sr_date" formatted="false">%s %s %s, hafta %s</string>
     <string name="sr_battery" formatted="false">pil yüzde %s%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, alarmı açar</string>

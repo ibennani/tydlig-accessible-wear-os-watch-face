@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Uri s-sekondi</string>
-    <string name="cfg_ring" formatted="false">Uri ċ-ċirku tas-sekondi</string>
     <string name="cfg_sparkle" formatted="false">Xrara (animata)</string>
+    <string name="cfg_date" formatted="false">Uri d-data</string>
+    <string name="cfg_week" formatted="false">Uri n-numru tal-ġimgħa</string>
+    <string name="cfg_steps" formatted="false">Uri l-passi</string>
+    <string name="cfg_battery" formatted="false">Uri l-batterija</string>
+    <string name="cfg_heart" formatted="false">Uri r-rata tal-qalb</string>
+    <string name="cfg_weather" formatted="false">Uri t-temp</string>
+    <string name="cfg_24h" formatted="false">Arloġġ ta’ 24 siegħa</string>
+    <string name="cfg_color" formatted="false">Kulur</string>
+    <string name="col_sun" formatted="false">Isegwi x-xemx</string>
+    <string name="col_white" formatted="false">Abjad</string>
+    <string name="col_yellow" formatted="false">Isfar</string>
+    <string name="col_cyan" formatted="false">Turkważ</string>
+    <string name="col_green" formatted="false">Aħdar</string>
+    <string name="col_pink" formatted="false">Roża</string>
+    <string name="col_orange" formatted="false">Oranġjo</string>
+    <string name="cfg_aod" formatted="false">Dawl tal-iskrin dejjem mixgħul</string>
+    <string name="aod_normal" formatted="false">Normali</string>
+    <string name="aod_dim" formatted="false">Imċajpar (jiffranka l-batterija)</string>
+    <string name="aod_bright" formatted="false">Qawwi</string>
+    <string name="cfg_ring" formatted="false">Ċirku tas-sekondi</string>
+    <string name="ring_smooth" formatted="false">Bla waqfien</string>
+    <string name="ring_tick" formatted="false">Bit-tektik (jiffranka l-batterija)</string>
+    <string name="ring_off" formatted="false">Mitfi</string>
+    <string name="sr_week" formatted="false">Ġimgħa %s</string>
     <string name="sr_date" formatted="false">%s %s %s, ġimgħa %s</string>
     <string name="sr_battery" formatted="false">batterija %s fil-mija%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, jiftaħ l-allarm</string>

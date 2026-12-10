@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Mostra els segons</string>
-    <string name="cfg_ring" formatted="false">Mostra l\'anell dels segons</string>
     <string name="cfg_sparkle" formatted="false">Espurna (animada)</string>
+    <string name="cfg_date" formatted="false">Mostra la data</string>
+    <string name="cfg_week" formatted="false">Mostra el número de setmana</string>
+    <string name="cfg_steps" formatted="false">Mostra els passos</string>
+    <string name="cfg_battery" formatted="false">Mostra la bateria</string>
+    <string name="cfg_heart" formatted="false">Mostra el pols</string>
+    <string name="cfg_weather" formatted="false">Mostra el temps</string>
+    <string name="cfg_24h" formatted="false">Rellotge de 24 hores</string>
+    <string name="cfg_color" formatted="false">Color</string>
+    <string name="col_sun" formatted="false">Segueix el sol</string>
+    <string name="col_white" formatted="false">Blanc</string>
+    <string name="col_yellow" formatted="false">Groc</string>
+    <string name="col_cyan" formatted="false">Turquesa</string>
+    <string name="col_green" formatted="false">Verd</string>
+    <string name="col_pink" formatted="false">Rosa</string>
+    <string name="col_orange" formatted="false">Taronja</string>
+    <string name="cfg_aod" formatted="false">Brillantor de la pantalla sempre activa</string>
+    <string name="aod_normal" formatted="false">Normal</string>
+    <string name="aod_dim" formatted="false">Atenuada (estalvia bateria)</string>
+    <string name="aod_bright" formatted="false">Brillant</string>
+    <string name="cfg_ring" formatted="false">Anell de segons</string>
+    <string name="ring_smooth" formatted="false">Suau</string>
+    <string name="ring_tick" formatted="false">A salts (estalvia bateria)</string>
+    <string name="ring_off" formatted="false">Desactivat</string>
+    <string name="sr_week" formatted="false">Setmana %s</string>
     <string name="sr_date" formatted="false">%s %s %s, setmana %s</string>
     <string name="sr_battery" formatted="false">bateria %s per cent%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, obre les alarmes</string>

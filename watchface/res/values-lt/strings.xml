@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Rodyti sekundes</string>
-    <string name="cfg_ring" formatted="false">Rodyti sekundžių žiedą</string>
     <string name="cfg_sparkle" formatted="false">Kibirkštis (animuota)</string>
+    <string name="cfg_date" formatted="false">Rodyti datą</string>
+    <string name="cfg_week" formatted="false">Rodyti savaitės numerį</string>
+    <string name="cfg_steps" formatted="false">Rodyti žingsnius</string>
+    <string name="cfg_battery" formatted="false">Rodyti bateriją</string>
+    <string name="cfg_heart" formatted="false">Rodyti pulsą</string>
+    <string name="cfg_weather" formatted="false">Rodyti orus</string>
+    <string name="cfg_24h" formatted="false">24 valandų laikrodis</string>
+    <string name="cfg_color" formatted="false">Spalva</string>
+    <string name="col_sun" formatted="false">Seka saulę</string>
+    <string name="col_white" formatted="false">Balta</string>
+    <string name="col_yellow" formatted="false">Geltona</string>
+    <string name="col_cyan" formatted="false">Turkio</string>
+    <string name="col_green" formatted="false">Žalia</string>
+    <string name="col_pink" formatted="false">Rožinė</string>
+    <string name="col_orange" formatted="false">Oranžinė</string>
+    <string name="cfg_aod" formatted="false">Visada įjungto ekrano ryškumas</string>
+    <string name="aod_normal" formatted="false">Įprastas</string>
+    <string name="aod_dim" formatted="false">Pritemdytas (taupo bateriją)</string>
+    <string name="aod_bright" formatted="false">Ryškus</string>
+    <string name="cfg_ring" formatted="false">Sekundžių žiedas</string>
+    <string name="ring_smooth" formatted="false">Sklandus</string>
+    <string name="ring_tick" formatted="false">Tiksintis (taupo bateriją)</string>
+    <string name="ring_off" formatted="false">Išjungta</string>
+    <string name="sr_week" formatted="false">Savaitė %s</string>
     <string name="sr_date" formatted="false">%s, %s %s d., savaitė %s</string>
     <string name="sr_battery" formatted="false">baterija %s procentų%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, atidaro žadintuvą</string>

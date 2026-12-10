@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Másodpercek megjelenítése</string>
-    <string name="cfg_ring" formatted="false">Másodpercgyűrű megjelenítése</string>
     <string name="cfg_sparkle" formatted="false">Szikra (animált)</string>
+    <string name="cfg_date" formatted="false">Dátum megjelenítése</string>
+    <string name="cfg_week" formatted="false">Hét számának megjelenítése</string>
+    <string name="cfg_steps" formatted="false">Lépések megjelenítése</string>
+    <string name="cfg_battery" formatted="false">Akkumulátor megjelenítése</string>
+    <string name="cfg_heart" formatted="false">Pulzus megjelenítése</string>
+    <string name="cfg_weather" formatted="false">Időjárás megjelenítése</string>
+    <string name="cfg_24h" formatted="false">24 órás formátum</string>
+    <string name="cfg_color" formatted="false">Szín</string>
+    <string name="col_sun" formatted="false">Követi a napot</string>
+    <string name="col_white" formatted="false">Fehér</string>
+    <string name="col_yellow" formatted="false">Sárga</string>
+    <string name="col_cyan" formatted="false">Türkiz</string>
+    <string name="col_green" formatted="false">Zöld</string>
+    <string name="col_pink" formatted="false">Rózsaszín</string>
+    <string name="col_orange" formatted="false">Narancs</string>
+    <string name="cfg_aod" formatted="false">Mindig bekapcsolt kijelző fényereje</string>
+    <string name="aod_normal" formatted="false">Normál</string>
+    <string name="aod_dim" formatted="false">Tompított (kíméli az akkut)</string>
+    <string name="aod_bright" formatted="false">Világos</string>
+    <string name="cfg_ring" formatted="false">Másodperc-gyűrű</string>
+    <string name="ring_smooth" formatted="false">Folyamatos</string>
+    <string name="ring_tick" formatted="false">Ugró (kíméli az akkut)</string>
+    <string name="ring_off" formatted="false">Ki</string>
+    <string name="sr_week" formatted="false">%s. hét</string>
     <string name="sr_date" formatted="false">%s %s., %s, %s. hét</string>
     <string name="sr_battery" formatted="false">akkumulátor %s százalék%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, megnyitja az ébresztőt</string>

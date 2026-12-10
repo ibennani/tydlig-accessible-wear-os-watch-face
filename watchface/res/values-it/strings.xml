@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Mostra i secondi</string>
-    <string name="cfg_ring" formatted="false">Mostra l\'anello dei secondi</string>
     <string name="cfg_sparkle" formatted="false">Scintilla (animata)</string>
+    <string name="cfg_date" formatted="false">Mostra data</string>
+    <string name="cfg_week" formatted="false">Mostra numero settimana</string>
+    <string name="cfg_steps" formatted="false">Mostra passi</string>
+    <string name="cfg_battery" formatted="false">Mostra batteria</string>
+    <string name="cfg_heart" formatted="false">Mostra battito</string>
+    <string name="cfg_weather" formatted="false">Mostra meteo</string>
+    <string name="cfg_24h" formatted="false">Formato 24 ore</string>
+    <string name="cfg_color" formatted="false">Colore</string>
+    <string name="col_sun" formatted="false">Segue il sole</string>
+    <string name="col_white" formatted="false">Bianco</string>
+    <string name="col_yellow" formatted="false">Giallo</string>
+    <string name="col_cyan" formatted="false">Turchese</string>
+    <string name="col_green" formatted="false">Verde</string>
+    <string name="col_pink" formatted="false">Rosa</string>
+    <string name="col_orange" formatted="false">Arancione</string>
+    <string name="cfg_aod" formatted="false">Luminosità schermo sempre attivo</string>
+    <string name="aod_normal" formatted="false">Normale</string>
+    <string name="aod_dim" formatted="false">Attenuata (risparmia batteria)</string>
+    <string name="aod_bright" formatted="false">Alta</string>
+    <string name="cfg_ring" formatted="false">Anello dei secondi</string>
+    <string name="ring_smooth" formatted="false">Fluido</string>
+    <string name="ring_tick" formatted="false">A scatti (risparmia batteria)</string>
+    <string name="ring_off" formatted="false">Disattivato</string>
+    <string name="sr_week" formatted="false">Settimana %s</string>
     <string name="sr_date" formatted="false">%s %s %s, settimana %s</string>
     <string name="sr_battery" formatted="false">batteria %s per cento%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, apre le sveglie</string>

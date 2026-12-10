@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Εμφάνιση δευτερολέπτων</string>
-    <string name="cfg_ring" formatted="false">Εμφάνιση δακτυλίου δευτερολέπτων</string>
     <string name="cfg_sparkle" formatted="false">Λάμψη (κινούμενη)</string>
+    <string name="cfg_date" formatted="false">Εμφάνιση ημερομηνίας</string>
+    <string name="cfg_week" formatted="false">Εμφάνιση αριθμού εβδομάδας</string>
+    <string name="cfg_steps" formatted="false">Εμφάνιση βημάτων</string>
+    <string name="cfg_battery" formatted="false">Εμφάνιση μπαταρίας</string>
+    <string name="cfg_heart" formatted="false">Εμφάνιση παλμών</string>
+    <string name="cfg_weather" formatted="false">Εμφάνιση καιρού</string>
+    <string name="cfg_24h" formatted="false">24ωρη μορφή</string>
+    <string name="cfg_color" formatted="false">Χρώμα</string>
+    <string name="col_sun" formatted="false">Ακολουθεί τον ήλιο</string>
+    <string name="col_white" formatted="false">Λευκό</string>
+    <string name="col_yellow" formatted="false">Κίτρινο</string>
+    <string name="col_cyan" formatted="false">Τιρκουάζ</string>
+    <string name="col_green" formatted="false">Πράσινο</string>
+    <string name="col_pink" formatted="false">Ροζ</string>
+    <string name="col_orange" formatted="false">Πορτοκαλί</string>
+    <string name="cfg_aod" formatted="false">Φωτεινότητα μόνιμης οθόνης</string>
+    <string name="aod_normal" formatted="false">Κανονική</string>
+    <string name="aod_dim" formatted="false">Χαμηλή (εξοικονομεί μπαταρία)</string>
+    <string name="aod_bright" formatted="false">Υψηλή</string>
+    <string name="cfg_ring" formatted="false">Δακτύλιος δευτερολέπτων</string>
+    <string name="ring_smooth" formatted="false">Ομαλός</string>
+    <string name="ring_tick" formatted="false">Με χτύπους (εξοικονομεί μπαταρία)</string>
+    <string name="ring_off" formatted="false">Ανενεργός</string>
+    <string name="sr_week" formatted="false">Εβδομάδα %s</string>
     <string name="sr_date" formatted="false">%s %s %s, εβδομάδα %s</string>
     <string name="sr_battery" formatted="false">μπαταρία %s τοις εκατό%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, ανοίγει το ξυπνητήρι</string>

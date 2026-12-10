@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Rādīt sekundes</string>
-    <string name="cfg_ring" formatted="false">Rādīt sekunžu gredzenu</string>
     <string name="cfg_sparkle" formatted="false">Dzirkstele (animēta)</string>
+    <string name="cfg_date" formatted="false">Rādīt datumu</string>
+    <string name="cfg_week" formatted="false">Rādīt nedēļas numuru</string>
+    <string name="cfg_steps" formatted="false">Rādīt soļus</string>
+    <string name="cfg_battery" formatted="false">Rādīt akumulatoru</string>
+    <string name="cfg_heart" formatted="false">Rādīt pulsu</string>
+    <string name="cfg_weather" formatted="false">Rādīt laikapstākļus</string>
+    <string name="cfg_24h" formatted="false">24 stundu pulkstenis</string>
+    <string name="cfg_color" formatted="false">Krāsa</string>
+    <string name="col_sun" formatted="false">Seko saulei</string>
+    <string name="col_white" formatted="false">Balta</string>
+    <string name="col_yellow" formatted="false">Dzeltena</string>
+    <string name="col_cyan" formatted="false">Tirkīza</string>
+    <string name="col_green" formatted="false">Zaļa</string>
+    <string name="col_pink" formatted="false">Rozā</string>
+    <string name="col_orange" formatted="false">Oranža</string>
+    <string name="cfg_aod" formatted="false">Vienmēr ieslēgta ekrāna spilgtums</string>
+    <string name="aod_normal" formatted="false">Parasts</string>
+    <string name="aod_dim" formatted="false">Aptumšots (taupa akumulatoru)</string>
+    <string name="aod_bright" formatted="false">Spilgts</string>
+    <string name="cfg_ring" formatted="false">Sekunžu gredzens</string>
+    <string name="ring_smooth" formatted="false">Plūstošs</string>
+    <string name="ring_tick" formatted="false">Tikšķošs (taupa akumulatoru)</string>
+    <string name="ring_off" formatted="false">Izslēgts</string>
+    <string name="sr_week" formatted="false">Nedēļa %s</string>
     <string name="sr_date" formatted="false">%s %s %s, nedēļa %s</string>
     <string name="sr_battery" formatted="false">akumulators %s procenti%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, atver modinātāju</string>

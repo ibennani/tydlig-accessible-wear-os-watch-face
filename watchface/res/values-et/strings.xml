@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Näita sekundeid</string>
-    <string name="cfg_ring" formatted="false">Näita sekundirõngast</string>
     <string name="cfg_sparkle" formatted="false">Säde (animeeritud)</string>
+    <string name="cfg_date" formatted="false">Näita kuupäeva</string>
+    <string name="cfg_week" formatted="false">Näita nädala numbrit</string>
+    <string name="cfg_steps" formatted="false">Näita samme</string>
+    <string name="cfg_battery" formatted="false">Näita akut</string>
+    <string name="cfg_heart" formatted="false">Näita pulssi</string>
+    <string name="cfg_weather" formatted="false">Näita ilma</string>
+    <string name="cfg_24h" formatted="false">24-tunnine kell</string>
+    <string name="cfg_color" formatted="false">Värv</string>
+    <string name="col_sun" formatted="false">Järgib päikest</string>
+    <string name="col_white" formatted="false">Valge</string>
+    <string name="col_yellow" formatted="false">Kollane</string>
+    <string name="col_cyan" formatted="false">Türkiis</string>
+    <string name="col_green" formatted="false">Roheline</string>
+    <string name="col_pink" formatted="false">Roosa</string>
+    <string name="col_orange" formatted="false">Oranž</string>
+    <string name="cfg_aod" formatted="false">Alati sees ekraani heledus</string>
+    <string name="aod_normal" formatted="false">Tavaline</string>
+    <string name="aod_dim" formatted="false">Hämardatud (säästab akut)</string>
+    <string name="aod_bright" formatted="false">Hele</string>
+    <string name="cfg_ring" formatted="false">Sekundirõngas</string>
+    <string name="ring_smooth" formatted="false">Sujuv</string>
+    <string name="ring_tick" formatted="false">Tiksuv (säästab akut)</string>
+    <string name="ring_off" formatted="false">Väljas</string>
+    <string name="sr_week" formatted="false">Nädal %s</string>
     <string name="sr_date" formatted="false">%s %s %s, nädal %s</string>
     <string name="sr_battery" formatted="false">aku %s protsenti%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, avab äratuse</string>

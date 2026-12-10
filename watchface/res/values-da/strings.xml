@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Vis sekunder</string>
-    <string name="cfg_ring" formatted="false">Vis sekundring</string>
     <string name="cfg_sparkle" formatted="false">Gnist (animeret)</string>
+    <string name="cfg_date" formatted="false">Vis dato</string>
+    <string name="cfg_week" formatted="false">Vis ugenummer</string>
+    <string name="cfg_steps" formatted="false">Vis skridt</string>
+    <string name="cfg_battery" formatted="false">Vis batteri</string>
+    <string name="cfg_heart" formatted="false">Vis puls</string>
+    <string name="cfg_weather" formatted="false">Vis vejr</string>
+    <string name="cfg_24h" formatted="false">24-timers ur</string>
+    <string name="cfg_color" formatted="false">Farve</string>
+    <string name="col_sun" formatted="false">Følger solen</string>
+    <string name="col_white" formatted="false">Hvid</string>
+    <string name="col_yellow" formatted="false">Gul</string>
+    <string name="col_cyan" formatted="false">Turkis</string>
+    <string name="col_green" formatted="false">Grøn</string>
+    <string name="col_pink" formatted="false">Lyserød</string>
+    <string name="col_orange" formatted="false">Orange</string>
+    <string name="cfg_aod" formatted="false">Lysstyrke for altid tændt</string>
+    <string name="aod_normal" formatted="false">Normal</string>
+    <string name="aod_dim" formatted="false">Dæmpet (sparer batteri)</string>
+    <string name="aod_bright" formatted="false">Lys</string>
+    <string name="cfg_ring" formatted="false">Sekundring</string>
+    <string name="ring_smooth" formatted="false">Glidende</string>
+    <string name="ring_tick" formatted="false">Tikkende (sparer batteri)</string>
+    <string name="ring_off" formatted="false">Fra</string>
+    <string name="sr_week" formatted="false">Uge %s</string>
     <string name="sr_date" formatted="false">%s %s %s, uge %s</string>
     <string name="sr_battery" formatted="false">batteri %s procent%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, åbner alarm</string>

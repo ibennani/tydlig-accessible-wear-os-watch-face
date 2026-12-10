@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Seconden tonen</string>
-    <string name="cfg_ring" formatted="false">Secondenring tonen</string>
     <string name="cfg_sparkle" formatted="false">Fonkeling (geanimeerd)</string>
+    <string name="cfg_date" formatted="false">Datum tonen</string>
+    <string name="cfg_week" formatted="false">Weeknummer tonen</string>
+    <string name="cfg_steps" formatted="false">Stappen tonen</string>
+    <string name="cfg_battery" formatted="false">Batterij tonen</string>
+    <string name="cfg_heart" formatted="false">Hartslag tonen</string>
+    <string name="cfg_weather" formatted="false">Weer tonen</string>
+    <string name="cfg_24h" formatted="false">24-uursklok</string>
+    <string name="cfg_color" formatted="false">Kleur</string>
+    <string name="col_sun" formatted="false">Volgt de zon</string>
+    <string name="col_white" formatted="false">Wit</string>
+    <string name="col_yellow" formatted="false">Geel</string>
+    <string name="col_cyan" formatted="false">Turquoise</string>
+    <string name="col_green" formatted="false">Groen</string>
+    <string name="col_pink" formatted="false">Roze</string>
+    <string name="col_orange" formatted="false">Oranje</string>
+    <string name="cfg_aod" formatted="false">Helderheid altijd-aan-scherm</string>
+    <string name="aod_normal" formatted="false">Normaal</string>
+    <string name="aod_dim" formatted="false">Gedimd (spaart batterij)</string>
+    <string name="aod_bright" formatted="false">Helder</string>
+    <string name="cfg_ring" formatted="false">Secondenring</string>
+    <string name="ring_smooth" formatted="false">Vloeiend</string>
+    <string name="ring_tick" formatted="false">Tikkend (spaart batterij)</string>
+    <string name="ring_off" formatted="false">Uit</string>
+    <string name="sr_week" formatted="false">Week %s</string>
     <string name="sr_date" formatted="false">%s %s %s, week %s</string>
     <string name="sr_battery" formatted="false">batterij %s procent%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, opent wekker</string>

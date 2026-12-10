@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Visa sekunder</string>
-    <string name="cfg_ring" formatted="false">Visa sekundring</string>
     <string name="cfg_sparkle" formatted="false">Gnista (animerad)</string>
+    <string name="cfg_date" formatted="false">Visa datum</string>
+    <string name="cfg_week" formatted="false">Visa veckonummer</string>
+    <string name="cfg_steps" formatted="false">Visa steg</string>
+    <string name="cfg_battery" formatted="false">Visa batteri</string>
+    <string name="cfg_heart" formatted="false">Visa puls</string>
+    <string name="cfg_weather" formatted="false">Visa väder</string>
+    <string name="cfg_24h" formatted="false">24-timmarsklocka</string>
+    <string name="cfg_color" formatted="false">Färg</string>
+    <string name="col_sun" formatted="false">Följer solen</string>
+    <string name="col_white" formatted="false">Vit</string>
+    <string name="col_yellow" formatted="false">Gul</string>
+    <string name="col_cyan" formatted="false">Turkos</string>
+    <string name="col_green" formatted="false">Grön</string>
+    <string name="col_pink" formatted="false">Rosa</string>
+    <string name="col_orange" formatted="false">Orange</string>
+    <string name="cfg_aod" formatted="false">Ljusstyrka i always-on</string>
+    <string name="aod_normal" formatted="false">Normal</string>
+    <string name="aod_dim" formatted="false">Dämpad (sparar batteri)</string>
+    <string name="aod_bright" formatted="false">Ljus</string>
+    <string name="cfg_ring" formatted="false">Sekundring</string>
+    <string name="ring_smooth" formatted="false">Glidande</string>
+    <string name="ring_tick" formatted="false">Tickande (sparar batteri)</string>
+    <string name="ring_off" formatted="false">Av</string>
+    <string name="sr_week" formatted="false">Vecka %s</string>
     <string name="sr_date" formatted="false">%s %s %s, vecka %s</string>
     <string name="sr_battery" formatted="false">batteri %s procent%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, öppnar alarm</string>

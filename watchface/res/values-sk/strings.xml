@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Zobraziť sekundy</string>
-    <string name="cfg_ring" formatted="false">Zobraziť prstenec sekúnd</string>
     <string name="cfg_sparkle" formatted="false">Iskra (animovaná)</string>
+    <string name="cfg_date" formatted="false">Zobraziť dátum</string>
+    <string name="cfg_week" formatted="false">Zobraziť číslo týždňa</string>
+    <string name="cfg_steps" formatted="false">Zobraziť kroky</string>
+    <string name="cfg_battery" formatted="false">Zobraziť batériu</string>
+    <string name="cfg_heart" formatted="false">Zobraziť tep</string>
+    <string name="cfg_weather" formatted="false">Zobraziť počasie</string>
+    <string name="cfg_24h" formatted="false">24-hodinový formát</string>
+    <string name="cfg_color" formatted="false">Farba</string>
+    <string name="col_sun" formatted="false">Podľa slnka</string>
+    <string name="col_white" formatted="false">Biela</string>
+    <string name="col_yellow" formatted="false">Žltá</string>
+    <string name="col_cyan" formatted="false">Tyrkysová</string>
+    <string name="col_green" formatted="false">Zelená</string>
+    <string name="col_pink" formatted="false">Ružová</string>
+    <string name="col_orange" formatted="false">Oranžová</string>
+    <string name="cfg_aod" formatted="false">Jas vždy zapnutého displeja</string>
+    <string name="aod_normal" formatted="false">Normálny</string>
+    <string name="aod_dim" formatted="false">Stlmený (šetrí batériu)</string>
+    <string name="aod_bright" formatted="false">Jasný</string>
+    <string name="cfg_ring" formatted="false">Kruh sekúnd</string>
+    <string name="ring_smooth" formatted="false">Plynulý</string>
+    <string name="ring_tick" formatted="false">Tikajúci (šetrí batériu)</string>
+    <string name="ring_off" formatted="false">Vypnuté</string>
+    <string name="sr_week" formatted="false">Týždeň %s</string>
     <string name="sr_date" formatted="false">%s %s %s, týždeň %s</string>
     <string name="sr_battery" formatted="false">batéria %s percent%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, otvorí budík</string>

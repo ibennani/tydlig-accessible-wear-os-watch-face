@@ -20,6 +20,7 @@ RES = os.path.join(HERE, "..", "res")
 sys.path.insert(0, HERE)
 from strings import FIELDS, L
 from dates import D
+from strings_cfg import CFG_FIELDS, C
 from PIL import ImageFont
 
 # Android resource qualifier per language. "en" is the default (no qualifier).
@@ -169,6 +170,8 @@ def shift_y(xml, name, design, size):
 
 def build(code, tpl):
     s = dict(zip(FIELDS, L[code]))
+    s.update(zip(CFG_FIELDS, C[code]))
+    s["sr_week"] = s["week"]
     sizes = {
         "date": fit("date", date_samples(code)),
         "week": fit("week", [s["week"].replace("%s", n) for n in ("52", "53", "48")]),
@@ -204,7 +207,7 @@ def build(code, tpl):
     return xml, sizes, s
 
 def strings_xml(s):
-    names = ["cfg_seconds", "cfg_ring", "cfg_sparkle", "sr_date", "sr_battery", "sr_tap_time",
+    names = ["cfg_seconds", "cfg_sparkle"] + CFG_FIELDS + ["sr_week", "sr_date", "sr_battery", "sr_tap_time",
              "sr_tap_seconds", "sr_steps", "sr_tap_heart_rate", "sr_tap_weather", "sr_tap_weather_missing"]
     out = ['<?xml version="1.0" encoding="utf-8"?>', "<resources>",
            '    <string name="app_name" formatted="false">Tydlig</string>']
@@ -216,7 +219,7 @@ def strings_xml(s):
 
 def main():
     tpl = open(os.path.join(HERE, "watchface.template.xml"), encoding="utf-8").read()
-    assert set(L) == set(D), set(L) ^ set(D)
+    assert set(L) == set(D) == set(C), set(L) ^ set(D) ^ set(C)
     report = []
     for code in sorted(L):
         xml, sizes, s = build(code, tpl)

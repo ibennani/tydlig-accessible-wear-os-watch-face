@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Sekunden anzeigen</string>
-    <string name="cfg_ring" formatted="false">Sekundenring anzeigen</string>
     <string name="cfg_sparkle" formatted="false">Funkeln (animiert)</string>
+    <string name="cfg_date" formatted="false">Datum anzeigen</string>
+    <string name="cfg_week" formatted="false">Kalenderwoche anzeigen</string>
+    <string name="cfg_steps" formatted="false">Schritte anzeigen</string>
+    <string name="cfg_battery" formatted="false">Akku anzeigen</string>
+    <string name="cfg_heart" formatted="false">Puls anzeigen</string>
+    <string name="cfg_weather" formatted="false">Wetter anzeigen</string>
+    <string name="cfg_24h" formatted="false">24-Stunden-Format</string>
+    <string name="cfg_color" formatted="false">Farbe</string>
+    <string name="col_sun" formatted="false">Folgt der Sonne</string>
+    <string name="col_white" formatted="false">Weiß</string>
+    <string name="col_yellow" formatted="false">Gelb</string>
+    <string name="col_cyan" formatted="false">Türkis</string>
+    <string name="col_green" formatted="false">Grün</string>
+    <string name="col_pink" formatted="false">Rosa</string>
+    <string name="col_orange" formatted="false">Orange</string>
+    <string name="cfg_aod" formatted="false">Helligkeit im Always-on-Modus</string>
+    <string name="aod_normal" formatted="false">Normal</string>
+    <string name="aod_dim" formatted="false">Gedimmt (spart Akku)</string>
+    <string name="aod_bright" formatted="false">Hell</string>
+    <string name="cfg_ring" formatted="false">Sekundenring</string>
+    <string name="ring_smooth" formatted="false">Gleitend</string>
+    <string name="ring_tick" formatted="false">Tickend (spart Akku)</string>
+    <string name="ring_off" formatted="false">Aus</string>
+    <string name="sr_week" formatted="false">Woche %s</string>
     <string name="sr_date" formatted="false">%s %s %s, Woche %s</string>
     <string name="sr_battery" formatted="false">Akku %s Prozent%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, öffnet Wecker</string>

@@ -2,8 +2,31 @@
 <resources>
     <string name="app_name" formatted="false">Tydlig</string>
     <string name="cfg_seconds" formatted="false">Mostrar segundos</string>
-    <string name="cfg_ring" formatted="false">Mostrar anillo de segundos</string>
     <string name="cfg_sparkle" formatted="false">Destello (animado)</string>
+    <string name="cfg_date" formatted="false">Mostrar fecha</string>
+    <string name="cfg_week" formatted="false">Mostrar número de semana</string>
+    <string name="cfg_steps" formatted="false">Mostrar pasos</string>
+    <string name="cfg_battery" formatted="false">Mostrar batería</string>
+    <string name="cfg_heart" formatted="false">Mostrar pulso</string>
+    <string name="cfg_weather" formatted="false">Mostrar tiempo</string>
+    <string name="cfg_24h" formatted="false">Reloj de 24 horas</string>
+    <string name="cfg_color" formatted="false">Color</string>
+    <string name="col_sun" formatted="false">Sigue al sol</string>
+    <string name="col_white" formatted="false">Blanco</string>
+    <string name="col_yellow" formatted="false">Amarillo</string>
+    <string name="col_cyan" formatted="false">Turquesa</string>
+    <string name="col_green" formatted="false">Verde</string>
+    <string name="col_pink" formatted="false">Rosa</string>
+    <string name="col_orange" formatted="false">Naranja</string>
+    <string name="cfg_aod" formatted="false">Brillo de pantalla siempre activa</string>
+    <string name="aod_normal" formatted="false">Normal</string>
+    <string name="aod_dim" formatted="false">Atenuado (ahorra batería)</string>
+    <string name="aod_bright" formatted="false">Brillante</string>
+    <string name="cfg_ring" formatted="false">Anillo de segundos</string>
+    <string name="ring_smooth" formatted="false">Suave</string>
+    <string name="ring_tick" formatted="false">A saltos (ahorra batería)</string>
+    <string name="ring_off" formatted="false">Desactivado</string>
+    <string name="sr_week" formatted="false">Semana %s</string>
     <string name="sr_date" formatted="false">%s %s %s, semana %s</string>
     <string name="sr_battery" formatted="false">batería %s por ciento%s</string>
     <string name="sr_tap_time" formatted="false">%s:%s, abre alarmas</string>
