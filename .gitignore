@@ -12,3 +12,6 @@ local.properties
 *.keystore
 password.txt
 *.p12
+
+# Python
+__pycache__/

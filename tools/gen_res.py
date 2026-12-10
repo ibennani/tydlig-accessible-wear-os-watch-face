@@ -1,6 +1,9 @@
-# Generates the bitmap resources (bezel, shade, glow, sparkle, twinkle, weather icons)
+# Generates the bitmap resources (bezel with shade, glow, sparkle, twinkle, weather icons)
 # for the Tydlig watch face. Usage: python3 gen_res.py <output-directory>
 # Requires Pillow and numpy. Output is written to watchface/res/drawable-nodpi/.
+import os, sys, math
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
 OUT=sys.argv[1]; os.makedirs(OUT,exist_ok=True)
 BLUE=(96,194,254)
 def save(im,n): im.save(os.path.join(OUT,n+'.png'),optimize=True)
@@ -27,12 +30,17 @@ for i in range(60):
     a=math.radians(i*6-90); big=i%5==0; r1=190*S*2; r0=r1-(12 if big else 7)*S*2
     d.line([c+r0*math.cos(a),c+r0*math.sin(a),c+r1*math.cos(a),c+r1*math.sin(a)],fill=(255,255,255,170) if big else (255,255,255,95),width=int((3.6 if big else 1.8)*S*2))
 tk=tk.resize((W,W),Image.LANCZOS)
-save(Image.alpha_composite(bz,tk),'bezel')
-# ---- vertical shade ----
-sh=Image.new('RGBA',(8,450)); 
-for y in range(450): 
+bezel=Image.alpha_composite(bz,tk)
+# ---- vertical shade, baked into the bezel ----
+# The shade used to be its own full-screen layer under the bezel. Both are static
+# overlays on the background colour, so they are merged into one image (one full-screen
+# layer less to draw each frame). The result is stored at 480 px, the largest round
+# Wear OS screen, instead of 900 px: about a quarter of the texture memory, same look.
+D=480
+sh=Image.new('RGBA',(8,450))
+for y in range(450):
     for x in range(8): sh.putpixel((x,y),(0,0,0,int(178*y/449)))
-save(sh,'shade')
+save(Image.alpha_composite(sh.resize((D,D),Image.BILINEAR),bezel.resize((D,D),Image.LANCZOS)),'bezel')
 # ---- spark parts ----
 def glow(n,col,a):
     s=n*4; im=Image.new('RGBA',(s,s),(0,0,0,0)); ImageDraw.Draw(im).ellipse([s*0.3,s*0.3,s*0.7,s*0.7],fill=col+(a,))
